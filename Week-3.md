@@ -8,7 +8,7 @@
   * Danis
   * Cherly
   * Gonzalo
-  * Rebecca ![](http://introanimation.oldobjectsnewideas.com/wp-content/uploads/2017/09/undrstndg.gif)
+  * Rebecca
   * Christina
   * Taras
   * Radiya
