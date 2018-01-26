@@ -1,4 +1,3 @@
-Post a link to any animation you enjoy and a few sentences why. 
   * Mohammed Kawser
   * Hannah
   * Natasha
