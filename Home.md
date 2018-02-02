@@ -24,4 +24,4 @@ Post a link to your self portrait.
   * Kevin
   * Alejandra
   * Jieyun
-  * Yunzhao ![](http://weedit.photos/wp-content/uploads/2017/08_creative-self-portrait-ideas-photography/creative-self-portrait-ideas-photography-photo-editing-sample-600x300.jpg)
+  * Yunzhao ![](https://photos-3.dropbox.com/t/2/AACwCtRQa0vp5pF9_i63WKL3AlCVhXMvuNahLEs9_7k9Gw/12/415356686/jpeg/32x32/1/_/1/2/Untitled-1.jpg/EJ7NhKoDGL1KIAIoAg/-CtK7Ire3I3N0scptuN1FpnD4BXFjpVuhZRA6S8n-so?size=2048x1536&size_mode=3)
