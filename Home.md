@@ -21,7 +21,7 @@ Post a link to your self portrait.
   * Radiya
   * Alvin ![](https://3.bp.blogspot.com/-QqqUExJFbGo/WnPPzx922qI/AAAAAAAAao4/5qYD2RrHJ9ALiSyEyQ37NDO8uk4RaQH4QCK4BGAYYCw/s113/avatar_8bit.png)
   * Thamare
-  * Kevin
+  * Kevin - [Self Portrait] Under the SeaTrain with Kevin - https://www.instagram.com/p/BeWeVh4hvF2/?taken-by=true_silva_k
   * Alejandra
   * Jieyun
   * Martin ![](https://scontent-lga3-1.xx.fbcdn.net/v/t1.0-9/27540191_2072104399677627_2339062622852546117_n.jpg?oh=47499f0c966802f7de8ebec4d2b914fb&oe=5AD97B42)
