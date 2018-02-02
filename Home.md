@@ -10,7 +10,7 @@ Post a link to your self portrait.
 [G+ Profile](https://plus.google.com/u/0/+NatashaArias)
   * Amali
   * Xiu Ming
-  * Aaron
+  * Aaron ![](https://mail.google.com/mail/u/0/?ui=2&ik=2af125f3a2&view=fimg&th=16154544b70efdf2&attid=0.1&disp=emb&realattid=161545442d749a4b9261&attbid=ANGjdJ-Pue6NuzHawx01gTjXhIY6WZ22tZtm6mz8koYoFZJresuBA1mpQAcM7arqp95b-rzoJ38lXjM3Z3CSFB-MdDLstAPKfxXv7n-l7-sl3TnE5jPbdE9YgRAD_l0&sz=s0-l75-ft&ats=1517538650184&rm=16154544b70efdf2&zw&atsh=1)
   * Eryca
   * Danis
   * Cherly
@@ -19,9 +19,9 @@ Post a link to your self portrait.
   * Christina
   * Taras
   * Radiya
-  * Alvin
+  * Alvin ![](https://drive.google.com/file/d/0B0noCym39jL-V3p5UVVXc3pialk/view)
   * Thamare
   * Kevin
   * Alejandra
   * Jieyun
-  * Yunzhao ![](https://www.dropbox.com/s/41ro3zr8m4uz388/Untitled-1.jpg?dl=0)
+  * Yunzhao ![](https://photos-3.dropbox.com/t/2/AACwCtRQa0vp5pF9_i63WKL3AlCVhXMvuNahLEs9_7k9Gw/12/415356686/jpeg/32x32/1/_/1/2/Untitled-1.jpg/EJ7NhKoDGL1KIAIoAg/-CtK7Ire3I3N0scptuN1FpnD4BXFjpVuhZRA6S8n-so?size=2048x1536&size_mode=3)
