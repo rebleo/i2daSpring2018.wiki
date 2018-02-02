@@ -19,9 +19,9 @@ Post a link to your self portrait.
   * Christina
   * Taras
   * Radiya
-  * Alvin ![](https://drive.google.com/file/d/0B0noCym39jL-V3p5UVVXc3pialk/view)
+  * Alvin
   * Thamare
   * Kevin
   * Alejandra
   * Jieyun
-  * Yunzhao ![](https://photos-3.dropbox.com/t/2/AACwCtRQa0vp5pF9_i63WKL3AlCVhXMvuNahLEs9_7k9Gw/12/415356686/jpeg/32x32/1/_/1/2/Untitled-1.jpg/EJ7NhKoDGL1KIAIoAg/-CtK7Ire3I3N0scptuN1FpnD4BXFjpVuhZRA6S8n-so?size=2048x1536&size_mode=3)
+  * Yunzhao ![](https://www.dropbox.com/s/41ro3zr8m4uz388/Untitled-1.jpg?dl=0)
