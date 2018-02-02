@@ -10,7 +10,7 @@ Post a link to your self portrait.
 [G+](https://plus.google.com/u/0/+NatashaArias)
   * Amali
   * Xiu Ming
-  * Aaron ![](unnamed.jpg)
+  * Aaron ![](2014-02-17 16.27.54.jpg)
   * Eryca
   * Danis
   * Cherly
