@@ -25,4 +25,4 @@ Post a link to your self portrait.
   * Kevin
   * Alejandra
   * Jieyun
-  * Yunzhao ![](https://www.huffingtonpost.com/2012/10/23/bryan-saunders-drugs-self-portraits-bath-salts_n_2005825.html)
+  * Yunzhao ![](https://s-i.huffpost.com/gen/829011/images/o-BATH-SALTS-facebook.jpg)
