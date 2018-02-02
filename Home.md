@@ -6,7 +6,7 @@
 Post a link to your self portrait. 
   * Kawser![cool cat](https://vetstreet.brightspotcdn.com/dims4/default/f6e3702/2147483647/thumbnail/180x180/quality/90/?url=https%3A%2F%2Fvetstreet-brightspot.s3.amazonaws.com%2F17%2Fa85b40b3a511e092fe0050568d634f%2Ffile%2Fhub-cats-kitten.jpg)
   * Hannah
-  * Natasha![](https://photos.app.goo.gl/pvWIj0CRYz4lDk9u1)
+  * Natasha![](https://photos.google.com/share/AF1QipOm3sQDcb9GPrRdpeMknD5qtrBOyx1KFwGvzsb2i9eDo-RYdDzaZjY6gwgP3EzWfw?key=Y0U3elFiQURaRFYwMUNncDlXY3lPSnFHYnlRT19R)
 [G+ Profile](https://plus.google.com/u/0/+NatashaArias)
   * Amali
   * Xiu Ming
