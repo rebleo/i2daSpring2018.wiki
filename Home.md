@@ -13,7 +13,7 @@ Post a link to your self portrait.
   * Eryca
   * Danis
   * Cherly
-  * Gonzalo ![](https://mail.google.com/mail/u/0/#inbox/161544f4a24c45ec?projector=1&messagePartId=0.1)
+  * Gonzalo 
   * Professor Leopold ![](http://introanimation.oldobjectsnewideas.com/wp-content/uploads/2018/01/reb.jpg)
   * Christina
   * Taras
