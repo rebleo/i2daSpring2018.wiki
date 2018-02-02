@@ -25,4 +25,4 @@ Post a link to your self portrait.
   * Kevin
   * Alejandra
   * Jieyun
-  * Yunzhao ![](http://weedit.photos/wp-content/uploads/2017/08_creative-self-portrait-ideas-photography/creative-self-portrait-ideas-photography-photo-editing-sample-600x300.jpg)
+  * Martin ![](http://weedit.photos/wp-content/uploads/2017/08_creative-self-portrait-ideas-photography/creative-self-portrait-ideas-photography-photo-editing-sample-600x300.jpg)
