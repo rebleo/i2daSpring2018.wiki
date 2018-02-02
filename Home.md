@@ -7,14 +7,14 @@ Post a link to your self portrait.
   * Kawser![cool cat](https://vetstreet.brightspotcdn.com/dims4/default/f6e3702/2147483647/thumbnail/180x180/quality/90/?url=https%3A%2F%2Fvetstreet-brightspot.s3.amazonaws.com%2F17%2Fa85b40b3a511e092fe0050568d634f%2Ffile%2Fhub-cats-kitten.jpg)
   * Hannah
   * Natasha
-[photo](https://photos.app.goo.gl/GhIOf1hFTNeABgXr1)
+(photo)(https://photos.app.goo.gl/GhIOf1hFTNeABgXr1)
   * Amali
   * Xiu Ming
   * Aaron
   * Eryca
   * Danis
   * Cherly
-  * Gonzalo 
+  * Gonzalo ![](https://t00.deviantart.net/bw2kWBMlNZQKt6LMTvJ_u0jhPSw=/fit-in/700x350/filters:fixed_height(100,100):origin()/pre00/b86b/th/pre/i/2017/041/b/7/_anime_sketch__henry_montgolfier_by_ninetenonetyone-dayj6ia.jpg)
   * Professor Leopold ![](http://introanimation.oldobjectsnewideas.com/wp-content/uploads/2018/01/reb.jpg)
   * Christina
   * Taras
