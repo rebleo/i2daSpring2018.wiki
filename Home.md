@@ -24,4 +24,4 @@ Post a link to your self portrait.
   * Kevin
   * Alejandra
   * Jieyun
-  * Martin ![](https://s-i.huffpost.com/gen/829011/images/o-BATH-SALTS-facebook.jpg)
+  * Martin ![](https://scontent-lga3-1.xx.fbcdn.net/v/t1.0-9/27540191_2072104399677627_2339062622852546117_n.jpg?oh=47499f0c966802f7de8ebec4d2b914fb&oe=5AD97B42)
