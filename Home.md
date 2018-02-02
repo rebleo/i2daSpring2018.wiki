@@ -7,7 +7,7 @@ Post a link to your self portrait.
   * Kawser![cool cat](https://vetstreet.brightspotcdn.com/dims4/default/f6e3702/2147483647/thumbnail/180x180/quality/90/?url=https%3A%2F%2Fvetstreet-brightspot.s3.amazonaws.com%2F17%2Fa85b40b3a511e092fe0050568d634f%2Ffile%2Fhub-cats-kitten.jpg)
   * Hannah
   * Natasha
-![](https://photos.app.goo.gl/GhIOf1hFTNeABgXr1)
+
 [G+ Profile] (https://plus.google.com/u/0/+NatashaArias)
   * Amali
   * Xiu Ming
@@ -25,4 +25,4 @@ Post a link to your self portrait.
   * Kevin
   * Alejandra
   * Jieyun
-  * Martin ![](http://weedit.photos/wp-content/uploads/2017/08_creative-self-portrait-ideas-photography/creative-self-portrait-ideas-photography-photo-editing-sample-600x300.jpg)
+  * Yunzhao ![](http://weedit.photos/wp-content/uploads/2017/08_creative-self-portrait-ideas-photography/creative-self-portrait-ideas-photography-photo-editing-sample-600x300.jpg)
