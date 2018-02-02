@@ -10,7 +10,7 @@ Post a link to your self portrait.
 [G+ Profile](https://plus.google.com/u/0/+NatashaArias)
   * Amali
   * Xiu Ming
-  * Aaron ![](https://mail.google.com/mail/u/0/?ui=2&ik=2af125f3a2&view=fimg&th=16154544b70efdf2&attid=0.1&disp=emb&realattid=161545442d749a4b9261&attbid=ANGjdJ-Pue6NuzHawx01gTjXhIY6WZ22tZtm6mz8koYoFZJresuBA1mpQAcM7arqp95b-rzoJ38lXjM3Z3CSFB-MdDLstAPKfxXv7n-l7-sl3TnE5jPbdE9YgRAD_l0&sz=s0-l75-ft&ats=1517538650184&rm=16154544b70efdf2&zw&atsh=1)
+  * Aaron![](https://mail.google.com/mail/u/0/?ui=2&ik=2af125f3a2&view=fimg&th=16154544b70efdf2&attid=0.1&disp=emb&realattid=161545442d749a4b9261&attbid=ANGjdJ-Pue6NuzHawx01gTjXhIY6WZ22tZtm6mz8koYoFZJresuBA1mpQAcM7arqp95b-rzoJ38lXjM3Z3CSFB-MdDLstAPKfxXv7n-l7-sl3TnE5jPbdE9YgRAD_l0&sz=s0-l75-ft&ats=1517538650184&rm=16154544b70efdf2&zw&atsh=1)
   * Eryca
   * Danis
   * Cherly
