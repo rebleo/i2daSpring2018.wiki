@@ -19,7 +19,7 @@ Post a link to your self portrait.
   * Christina
   * Taras
   * Radiya
-  * Alvin ![](https://drive.google.com/file/d/0B0noCym39jL-V3p5UVVXc3pialk/view)
+  * Alvin ![](https://plus.google.com/u/0/photos/107552331343535517110/albums/profile/5907304151201669586?iso=false)
   * Thamare
   * Kevin
   * Alejandra
