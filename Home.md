@@ -8,6 +8,7 @@ Post a link to your self portrait.
   * Hannah
   * Natasha
 ![](https://photos.app.goo.gl/GhIOf1hFTNeABgXr1)
+[G+ Profile] (https://plus.google.com/u/0/+NatashaArias)
   * Amali
   * Xiu Ming
   * Aaron
