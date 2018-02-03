@@ -10,7 +10,7 @@ Post a link to any animation you enjoy and a few sentences why.
   * Eryca
   * Danis
   * Cherly
-  * Gonzalo
+  * Gonzalo - [Superman: The Animated Series](https://www.youtube.com/watch?v=ZyILB1cVS7g)This show was one of the first cartoons that I can remember watching in my early youth years. I was such a big fan of the comic book cartoon shows that would air on TV and always would be sitting at the edge of my seat just waiting to see whats going to happen. Also as I look back on some of the episodes, being a violent show it had its moments where they actually taught me some life lessons on what it mean to be a good person, stand up for those in need, and standing up for what you believe. What better character can teach what is mean to be a hero then Superman?   
 
   * Professor Leopold - 
   [Daria is an awesome televison EVENT](http://www.mtv.com/episodes/z6hbif/daria-esteemsters-season-1-ep-101) I always liked how quiet this show was. 
