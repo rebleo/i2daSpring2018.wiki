@@ -13,7 +13,7 @@ Post a link to your self portrait.
   * Amali
   * Xiu Ming
   * Aaron![](2014-02-17 16.27.54.jpg)
-  * Eryca ![Eryca](https://www.nationalgeographic.com/animals/mammals/d/domestic-dog/#/domestic-dog.jpg)
+  * Eryca ![Eryca](https://www.nationalgeographic.com/content/dam/animals/pictures/mammals/d/domestic-dog/domestic-dog.adapt.1900.1.jpg)
   * Danis
   * Cherly
   * Gonzalo ![](https://t00.deviantart.net/bw2kWBMlNZQKt6LMTvJ_u0jhPSw=/fit-in/700x350/filters:fixed_height(100,100):origin()/pre00/b86b/th/pre/i/2017/041/b/7/_anime_sketch__henry_montgolfier_by_ninetenonetyone-dayj6ia.jpg)
