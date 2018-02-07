@@ -18,7 +18,7 @@ Post a link to your self portrait.
   * Cherly
   * Gonzalo ![](https://t00.deviantart.net/bw2kWBMlNZQKt6LMTvJ_u0jhPSw=/fit-in/700x350/filters:fixed_height(100,100):origin()/pre00/b86b/th/pre/i/2017/041/b/7/_anime_sketch__henry_montgolfier_by_ninetenonetyone-dayj6ia.jpg)
   * Professor Leopold ![](http://introanimation.oldobjectsnewideas.com/wp-content/uploads/2018/01/reb.jpg)
-  * Christina
+  * Christina![](https://medium.com/p/b7cce4a86b91/edit)
   * Taras
   * Radiya
   * Alvin ![](https://3.bp.blogspot.com/-QqqUExJFbGo/WnPPzx922qI/AAAAAAAAao4/5qYD2RrHJ9ALiSyEyQ37NDO8uk4RaQH4QCK4BGAYYCw/s113/avatar_8bit.png)
