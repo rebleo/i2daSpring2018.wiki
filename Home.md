@@ -22,7 +22,7 @@ Post a link to your self portrait.
   * Taras
   * Radiya
   * Alvin ![](https://3.bp.blogspot.com/-QqqUExJFbGo/WnPPzx922qI/AAAAAAAAao4/5qYD2RrHJ9ALiSyEyQ37NDO8uk4RaQH4QCK4BGAYYCw/s113/avatar_8bit.png)
-  * Thamare
+  * Thamare ! [] (http://www.valeriestar.com/wordpress/wp-content/uploads/2013/03/olive_pose12.png)
   * Kevin - ![Kevin Silva](https://kevinartstudios.com/animationblog/wp-content/uploads/2018/02/Metro_Under_Water.jpg)
 link - https://kevinartstudios.com/animationblog/index.php/2018/02/02/self-portrait/
   * Alejandra
