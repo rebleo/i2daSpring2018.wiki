@@ -25,6 +25,6 @@ Post a link to your self portrait.
   * Thamare ![](http://www.valeriestar.com/wordpress/wp-content/uploads/2013/03/olive_pose12.png)
   * Kevin - ![Kevin Silva](https://kevinartstudios.com/animationblog/wp-content/uploads/2018/02/Metro_Under_Water.jpg)
 link - https://kevinartstudios.com/animationblog/index.php/2018/02/02/self-portrait/
-  * Alejandra
+  * Alejandra![](https://avatars2.githubusercontent.com/u/36059251?s=400&u=35ab44e8ae7146c6589b1d483533732b9182ae0e&v=4)
   * Jieyun
   * Martin ![](https://scontent-lga3-1.xx.fbcdn.net/v/t1.0-9/27540191_2072104399677627_2339062622852546117_n.jpg?oh=47499f0c966802f7de8ebec4d2b914fb&oe=5AD97B42)
