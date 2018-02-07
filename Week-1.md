@@ -4,7 +4,7 @@ Post a link to any animation you enjoy and a few sentences why.
   * Mohammed Kawser
   * Hannah
   * Natasha
-[Animaniacs](https://youtu.be/x88Z5txBc7w) Many other animated series bring back good memories but I'll mention this one. It was not only entertaining but it was fun to also learn from it and try to repeat all the countries. I also liked Courage the Cowardly Dog because it was funny but also a little scary as a kid. I also enjoyed any cartoon that showed characters that were a little off from reality because it was different and refreshing I guess.
+[Animaniacs](https://youtu.be/x88Z5txBc7w) Many other animated series bring back good memories but I'll mention this one. It was not only entertaining but it was fun to also learn from it and try to repeat all the countries. And the fact that your country was mentioned in an american show was kind of cool too; it was educational. I also liked Courage the Cowardly Dog because it was funny but also a little scary as a kid. I also enjoyed any cartoon that showed characters that were a little off from reality because it was different and refreshing I guess.
   * Amali
   * Xiu Ming
   * Aaron
