@@ -9,7 +9,7 @@ Post a link to your self portrait.
   * Sam [picture of me](https://drive.google.com/file/d/1E-L68vBw9WIAPNA_f7XVIzHxFE9uPaWx/view?usp=sharing)
 [funny animation](https://www.youtube.com/watch?v=Ww22UCUrTIk) This was really funny to me because I am also a bit of a germaphobe and a public restroom is definitely a place I try to avoid. Definitely worth the watch till the very end. 
 
-  * Natasha![](https://drive.google.com/file/d/19xzUn8ak1F2mzQ0qsRngs7__qTmPEgBq/view?usp=sharing)
+  * Natasha![photo](https://drive.google.com/file/d/19xzUn8ak1F2mzQ0qsRngs7__qTmPEgBq/view?usp=sharing)
   * Amali
   * Xiu Ming
   * Aaron![](2014-02-17 16.27.54.jpg)
