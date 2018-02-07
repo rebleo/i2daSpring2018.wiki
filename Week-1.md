@@ -25,5 +25,5 @@ Post a link to any animation you enjoy and a few sentences why.
   * Thamare
   * Kevin
   * Alejandra - 
-[Grim Adventures of Billy and Mandy](https://www.youtube.com/watch?v=5u8mDloR0fU) is one of  the most memorable shows in my childhood. I love the dark humor the show had, now that I see it not really meant for young kids like me. There was never a real happy ending in the end of the episode. I also realized that I became Mandy.Should I be proud... I don't know.  
+[Grim Adventures of Billy and Mandy](https://www.youtube.com/watch?v=5u8mDloR0fU) is one of  the most memorable shows in my childhood. I love the dark humor the show had and now that I see it again it was not really meant for young kids like me. There was never a real happy ending in the end of the episode. I also realized that I became Mandy. Should I be proud? I don't know.  
   * Jieyun
