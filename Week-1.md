@@ -2,7 +2,7 @@
 ### Week 1 – February 1
 Post a link to any animation you enjoy and a few sentences why. 
   * Mohammed Kawser
-  * Hannah
+  * Hannah I really love [this](http://video.disney.com/watch/day-and-night-4be385ef1db3ea0e1266b068) animation that was released by Pixar alongside Toy Story 3 called Day and Night. They created characters that are embodiments of Night and Day. I found it really entertaining to watch these two characters explore themselves and each other to show that they are just different perspectives on the same world, one isn't better than the other. I also love stylistically how they combine 2D and 3D elements, and how they look almost like paper cut-outs. 
   * Natasha
 [Animaniacs](https://youtu.be/x88Z5txBc7w) Many other animated series bring back good memories but I'll mention this one. It was not only entertaining but it was fun to also learn from it and try to repeat all the countries. And the fact that your country was mentioned in an american show was kind of cool too; it was educational. I also liked Courage the Cowardly Dog because it was funny but also a little scary as a kid. I also enjoyed any cartoon that showed characters that were a little off from reality because it was different and refreshing I guess.
   * Amali [Jessica Rabbit "Do Right"](https://youtu.be/yy5THitqPBw)[Roger Rabbit](https://youtu.be/OfkzZUPs6BY)
