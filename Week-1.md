@@ -20,7 +20,7 @@ So, my favorite movie since 95' and i was born in 93' has always been and yet to
   That it was modeled on a sitcom style of humor but there was no studio audience telling you when to laugh. Sometimes you 
   are not sure if you are supposed to laugh and it feels awkward like high school actually felt.
   
-  * Christina
+  * Christina [Teen Titans](https://www.youtube.com/watch?v=UEuWeHkzRsY) was the only animation that my whole family watched together. I remember that it aired late Wednesday afternoons and if we were outside we would rush to get back home in time to watch it. I would have to have all my homework done to be able to watch tv but this was the only series that my mom watch even if my homework wasn't done. It wasn't your average super hero show that was serious the majority of the time. It's anime style and light humor separated it from all the other super hero shows I watched at the time. 
   * Taras
   * Radiya
   * Alvin
