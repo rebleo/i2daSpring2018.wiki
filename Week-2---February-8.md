@@ -1,5 +1,6 @@
- 
- * Mohammed Kawser
+### Post a link to your project 1 - animated gif.  
+  
+  * Mohammed Kawser
   * Hannah
   * Natasha
   * Amali
@@ -9,7 +10,7 @@
   * Danis
   * Cherly
   * Gonzalo
-  * Rebecca
+  * Rebecca - [The Title of My Project](http://oldobjectsnewideas.com/ida/undrstndg.gif)
   * Christina
   * Taras
   * Radiya
