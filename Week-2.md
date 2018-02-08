@@ -1,4 +1,5 @@
-### Post a link to your project 1 - animated gif.  
+### February 8
+#### Post a link to your project 1 - animated gif.  
   
   * Mohammed Kawser
   * Hannah
