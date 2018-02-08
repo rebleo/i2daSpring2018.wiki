@@ -14,7 +14,7 @@ Post a link to your self portrait.
   * Xiu Ming
   * Aaron![](2014-02-17 16.27.54.jpg)
   * Eryca ![Eryca](https://78.media.tumblr.com/53854fda23b8ab74a647d2990238bbf8/tumblr_p3qxccSWIo1x55cyao1_1280.jpg)
-  * Danis ![](https://www.instagram.com/p/BGa0pCBmnSq/?hl=en&taken-by=daniela.nyc)
+  * Danis ![](https://78.media.tumblr.com/abe3ad1578293eca64e6e6a4730fec59/tumblr_p3ubksmirD1x5pifxo1_1280.jpg)
   * Cherly
   * Gonzalo ![](https://t00.deviantart.net/bw2kWBMlNZQKt6LMTvJ_u0jhPSw=/fit-in/700x350/filters:fixed_height(100,100):origin()/pre00/b86b/th/pre/i/2017/041/b/7/_anime_sketch__henry_montgolfier_by_ninetenonetyone-dayj6ia.jpg)
   * Professor Leopold ![](http://introanimation.oldobjectsnewideas.com/wp-content/uploads/2018/01/reb.jpg)
