@@ -5,7 +5,6 @@
 
 ### 
 Post a link to your self portrait. 
-  * Kawser![cool cat](https://vetstreet.brightspotcdn.com/dims4/default/f6e3702/2147483647/thumbnail/180x180/quality/90/?url=https%3A%2F%2Fvetstreet-brightspot.s3.amazonaws.com%2F17%2Fa85b40b3a511e092fe0050568d634f%2Ffile%2Fhub-cats-kitten.jpg)
   * Hannah
   * Sam [picture of me](https://drive.google.com/file/d/1E-L68vBw9WIAPNA_f7XVIzHxFE9uPaWx/view?usp=sharing)
 [funny animation](https://www.youtube.com/watch?v=Ww22UCUrTIk) This was really funny to me because I am also a bit of a germaphobe and a public restroom is definitely a place I try to avoid. Definitely worth the watch till the very end. 
@@ -16,11 +15,9 @@ Post a link to your self portrait.
   * Aaron![](2014-02-17 16.27.54.jpg)
   * Eryca ![Eryca](https://78.media.tumblr.com/53854fda23b8ab74a647d2990238bbf8/tumblr_p3qxccSWIo1x55cyao1_1280.jpg)
   * Danis ![](https://78.media.tumblr.com/abe3ad1578293eca64e6e6a4730fec59/tumblr_p3ubksmirD1x5pifxo1_1280.jpg)
-  * Cherly
   * Gonzalo ![](https://t00.deviantart.net/bw2kWBMlNZQKt6LMTvJ_u0jhPSw=/fit-in/700x350/filters:fixed_height(100,100):origin()/pre00/b86b/th/pre/i/2017/041/b/7/_anime_sketch__henry_montgolfier_by_ninetenonetyone-dayj6ia.jpg)
   * Professor Leopold ![](http://introanimation.oldobjectsnewideas.com/wp-content/uploads/2018/01/reb.jpg)
   * Christina ![](https://cdn-images-1.medium.com/max/750/1*HKXxQGO9X1WX6neSO-dwaA.jpeg)
-  * Taras
   * Radiya![](https://i.redditmedia.com/W7oWwtUS3J2mf_JjTOJRSpgycyvrXMMsYvGhDRZPZQA.png?w=320&s=569d9ffb7a0755650775838c5cf1a8e5)
   * Alvin ![](https://3.bp.blogspot.com/-QqqUExJFbGo/WnPPzx922qI/AAAAAAAAao4/5qYD2RrHJ9ALiSyEyQ37NDO8uk4RaQH4QCK4BGAYYCw/s113/avatar_8bit.png)
   * Thamare ![](http://www.valeriestar.com/wordpress/wp-content/uploads/2013/03/olive_pose12.png)
