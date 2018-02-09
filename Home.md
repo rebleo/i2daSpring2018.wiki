@@ -20,7 +20,7 @@ Post a link to your self portrait.
   * Professor Leopold ![](http://introanimation.oldobjectsnewideas.com/wp-content/uploads/2018/01/reb.jpg)
   * Christina ![](https://cdn-images-1.medium.com/max/750/1*HKXxQGO9X1WX6neSO-dwaA.jpeg)
   * Radiya![](https://i.redditmedia.com/W7oWwtUS3J2mf_JjTOJRSpgycyvrXMMsYvGhDRZPZQA.png?w=320&s=569d9ffb7a0755650775838c5cf1a8e5)
-  * Robert ![here are some words](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Cat03.jpg/1200px-Cat03.jpg)
+  * Robert 
   * Alvin ![](https://3.bp.blogspot.com/-QqqUExJFbGo/WnPPzx922qI/AAAAAAAAao4/5qYD2RrHJ9ALiSyEyQ37NDO8uk4RaQH4QCK4BGAYYCw/s113/avatar_8bit.png)
   * Thamare ![](http://www.valeriestar.com/wordpress/wp-content/uploads/2013/03/olive_pose12.png)
   * Kevin - ![Kevin Silva](https://kevinartstudios.com/animationblog/wp-content/uploads/2018/02/Metro_Under_Water.jpg)
