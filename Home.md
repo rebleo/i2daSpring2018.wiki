@@ -6,7 +6,7 @@
 ### 
 Post a link to your self portrait. 
   * Hannah
-  * Sam [picture of me](https://drive.google.com/file/d/1E-L68vBw9WIAPNA_f7XVIzHxFE9uPaWx/view?usp=sharing)
+  * Sam ![picture of me](https://mir-cdn.behance.net/v1/rendition/project_modules/1400/3d83dd61891085.5a7cfe496ad75.jpg)
 [funny animation](https://www.youtube.com/watch?v=Ww22UCUrTIk) This was really funny to me because I am also a bit of a germaphobe and a public restroom is definitely a place I try to avoid. Definitely worth the watch till the very end. 
 
   * Natasha![](https://photos.google.com/photo/AF1QipO_YnjHf2FKeopyjuXtrA-9b1ifHiwLNhanjuKV)
