@@ -19,7 +19,6 @@ So, my favorite movie since 95' and i was born in 93' has always been and yet to
   are not sure if you are supposed to laugh and it feels awkward like high school actually felt.
   
   * Christina- [Teen Titans](https://www.youtube.com/watch?v=UEuWeHkzRsY) was the only animation that my whole family watched together when I was in elementary school. I remember that it would airlate Wednesday afternoons and if we were outside we would rush to get back home in time to watch it. I would have to have all my homework done to be able to watch TV but this was the only series that my mom would let me watch even if my homework wasn't done. It wasn't your average super hero show that was serious the majority of the time. Its anime style and humor separated it from all the other super hero shows I watched at the time. 
-  * Taras
   * Radiya- [Codename Kids Next Door](https://www.youtube.com/watch?v=AQrim_d2X78) basically enveloped me in the idea that kids secretly controlled the world. They were basically S.H.I.E.L.D but like for kids. I loved superhero shows but there weren't a lot of heroes showing on tv that I could relate to age wise, everyone was either a teenager or an adult. This show was cool because it provided that outlet and concept that even though you're a tiny little person you could still try to make a difference. Also they had a super cool treehouse with contraptions that could transform into power ranger-esque robots so that alone was incentive to watch the show. 
   * Alvin
   * Thamare
