@@ -10,7 +10,7 @@
   * Eryca
   * Danis
   * Cherly
-  * Gonzalo
+  * Gonzalo [I Have The Power!!!](https://gonzalo1621.tumblr.com/post/170819677388/i-have-the-power)
   * Rebecca - [The Title of My Project](http://oldobjectsnewideas.com/ida/undrstndg.gif)
   * Christina
   * Taras
