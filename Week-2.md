@@ -7,7 +7,7 @@
   * Amali
   * Xiu Ming
   * Aaron
-  * Sam ![Tree cycle](https://www.behance.net/gallery/62068929/tree-cycle) 
+  * Sam [Tree Cycle](https://www.behance.net/gallery/62068929/tree-cycle)
   * Eryca
   * Danis
   * Cherly
