@@ -4,7 +4,7 @@
   * Mohammed Kawser
   * Hannah
   * Natasha
-  * Amali [Made 2 Gifs](aroxanac.tumblr.com)
+  * Amali [Tumblr Link](https://aroxanac.tumblr.com)
   * Xiu Ming
   * Aaron
   * Sam [Tree Cycle](https://www.behance.net/gallery/62068929/tree-cycle)
