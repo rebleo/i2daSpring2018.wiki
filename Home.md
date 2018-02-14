@@ -7,8 +7,6 @@
 Post a link to your self portrait. 
   * Hannah
   * Sam ![picture of me](https://mir-cdn.behance.net/v1/rendition/project_modules/1400/3d83dd61891085.5a7cfe496ad75.jpg)
-[funny animation](https://www.youtube.com/watch?v=Ww22UCUrTIk) This was really funny to me because I am also a bit of a germaphobe and a public restroom is definitely a place I try to avoid. Definitely worth the watch till the very end. 
-
   * Natasha![](https://photos.google.com/photo/AF1QipO_YnjHf2FKeopyjuXtrA-9b1ifHiwLNhanjuKV)
   * Amali ![](https://preview.ibb.co/fAHn0c/self_portrait.jpg)
   * Xiu Ming
