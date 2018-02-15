@@ -17,7 +17,7 @@
   * Robert
   * Alvin
   * Thamare [Blue box](https://youtu.be/HgW-9mmFO_4)
-  * Kevin[Sword](https://kevinartstudios.com/animationblog/index.php/2018/02/15/sword-animation/)
+  * Kevin [Sword](https://kevinartstudios.com/animationblog/index.php/2018/02/15/sword-animation/)
   * Alejandra [Hair](https://groncha23.tumblr.com/post/170883395020/hair)
   * Jieyun [Raining Day](https://jx400343878.wordpress.com/2018/02/15/raining-day/)
   * Yunzhao [Jumping Robot](https://www.dropbox.com/s/qkpxzt6rdvln64d/Yunzhao-Liu.gif?dl=0)
