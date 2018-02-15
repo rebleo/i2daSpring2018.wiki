@@ -1,7 +1,7 @@
 ### February 8
 #### Post a link to your project 1 - animated gif.  
   
-  * Hannah
+  * Hannah [Flower GIF](https://hai2daspring2018.wordpress.com/2018/02/15/week-2-assignment-animated-gif/)
   * Natasha [Coiled](https://wordpress.com/post/natashaarias.wordpress.com/10)
   * Amali [Tumblr Link](https://aroxanac.tumblr.com)
   * Xiu Ming
