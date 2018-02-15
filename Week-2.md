@@ -17,7 +17,7 @@
   * Taras
   * Radiya
   * Alvin
-  * Thamare [the blue box](https://youtu.be/HgW-9mmFO_4)
+  * Thamare [Blue box](https://youtu.be/HgW-9mmFO_4)
   * Kevin
   * Alejandra
   * Jieyun
