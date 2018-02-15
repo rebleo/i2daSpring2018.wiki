@@ -20,4 +20,4 @@
   * Kevin
   * Alejandra
   * Jieyun
-  * Yunzhao [Jumping Robot](https://www.dropbox.com/s/tabparvy9bypdre/Yunzhao%20Liu.gif?dl=0)
+  * Yunzhao [Jumping Robot](https://www.dropbox.com/s/qkpxzt6rdvln64d/Yunzhao-Liu.gif?dl=0)
