@@ -13,7 +13,7 @@
   * Cherly
   * Gonzalo [I Have The Power!!!](https://gonzalo1621.tumblr.com/post/170819677388/i-have-the-power)
   * Rebecca - [The Title of My Project](http://oldobjectsnewideas.com/ida/undrstndg.gif)
-  * Christina
+  * Christina- [Bird!](https://cdn-images-1.medium.com/max/1000/1*6RY34QVvJjxv4Bw8k2LRwA.gif)
   * Taras
   * Radiya
   * Alvin
