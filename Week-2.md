@@ -15,7 +15,7 @@
   * Christina- [Bird!](https://cdn-images-1.medium.com/max/1000/1*6RY34QVvJjxv4Bw8k2LRwA.gif)
   * Radiya- [Room Phases](https://78.media.tumblr.com/c6d91b323eefdf5bd04f163622f08db3/tumblr_p47qpbGUX91w0obsfo1_1280.gif)
   * Robert
-  * Alvin ![A Snail Runs.](https://alvinprophete.wordpress.com/2018/02/15/a-snail-runs/)
+  * Alvin [A Snail Runs.](https://alvinprophete.wordpress.com/2018/02/15/a-snail-runs/)
   * Thamare [Blue box](https://youtu.be/HgW-9mmFO_4)
   * Kevin [Sword](https://kevinartstudios.com/animationblog/index.php/2018/02/15/sword-animation/)
   * Alejandra [Hair](https://groncha23.tumblr.com/post/170883395020/hair)
