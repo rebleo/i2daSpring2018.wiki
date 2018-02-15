@@ -5,7 +5,7 @@
   * Natasha [Coiled](https://wordpress.com/post/natashaarias.wordpress.com/10)
   * Amali [Tumblr Link](https://aroxanac.tumblr.com)
   * Xiu Ming
-  * Aaron
+  * Aaron [jumping GIF] https://drive.google.com/drive/my-drive
   * Danielle
   * Sam [Tree Cycle](https://www.behance.net/gallery/62068929/tree-cycle)
   * Eryca [Hand](https://www.tumblr.com/blog/sheiserycatalia)
