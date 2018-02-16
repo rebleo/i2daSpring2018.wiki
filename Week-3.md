@@ -6,7 +6,7 @@
   * Danielle
   * Eryca
   * Danis
-  * Gonzalo
+  * Gonzalo (Image frame)[https://gonzalo1621.tumblr.com/post/170949142798]
   * Rebecca
   * Christina
   * Radiya
