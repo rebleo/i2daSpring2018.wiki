@@ -4,7 +4,7 @@
   * Hannah [Flower GIF](https://hai2daspring2018.wordpress.com/2018/02/15/week-2-assignment-animated-gif/)
   * Natasha [Coiled](https://wordpress.com/post/natashaarias.wordpress.com/10)
   * Amali [Tumblr Link](https://aroxanac.tumblr.com)
-  * Xiu Ming
+  * Xiu Ming [Color](https://drive.google.com/drive/my-drive)
   * Aaron [splash jump GIF](https://drive.google.com/file/d/1E6am89TXBHsX-B4thk9J-OyysZ6OFv0U/view?usp=sharing)
   * Danielle
   * Sam [Tree Cycle](https://www.behance.net/gallery/62068929/tree-cycle)
