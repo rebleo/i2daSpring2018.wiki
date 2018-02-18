@@ -26,4 +26,4 @@ link - https://kevinartstudios.com/animationblog/index.php/2018/02/02/self-portr
   * Alejandra![](https://avatars2.githubusercontent.com/u/36059251?s=400&u=35ab44e8ae7146c6589b1d483533732b9182ae0e&v=4)
   * Jieyun![It's me](http://a1.qpic.cn/psb?/V10Yualf2sxwT0/2sYttIlTlSkVlwaBfE2JvCtu92dyJQFfJ2MJPNHZQh8!/b/dPQAAAAAAAAA&ek=1&kp=1&pt=0&bo=OASgBQAAAAARF7k!&vuin=554703398&tm=1518066000&sce=60-2-2&rf=viewer_4)
   * Martin ![](https://scontent-lga3-1.xx.fbcdn.net/v/t1.0-9/27540191_2072104399677627_2339062622852546117_n.jpg?oh=47499f0c966802f7de8ebec4d2b914fb&oe=5AD97B42)
-  * Cheryl![Portrait](https://www.behance.net/gallery/62212763/Portrait)
+  * Cheryl ![Portrait] (https://mir-s3-cdn-cf.behance.net/project_modules/max_3840/d1a19962212763.5a890ac0087ab.jpg)
