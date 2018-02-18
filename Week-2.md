@@ -21,3 +21,4 @@
   * Alejandra [Hair](https://groncha23.tumblr.com/post/170883395020/hair)
   * Jieyun [Raining Day](https://jx400343878.wordpress.com/2018/02/15/raining-day/)
   * Yunzhao [Jumping Robot](https://www.dropbox.com/s/qkpxzt6rdvln64d/Yunzhao-Liu.gif?dl=0)
+  * Cheryl [Watercolor Bird](https://mir-s3-cdn-cf.behance.net/project_modules/fs/b0fce762212925.5a890e0ee83f5.gif)
