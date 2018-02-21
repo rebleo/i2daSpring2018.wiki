@@ -11,7 +11,7 @@
   * Christina
   * Radiya
   * Robert
-  * Sam ![Word Baloon](https://www.behance.net/gallery/62372907/Word-Ballon-concept)
+  * Sam [word balloon](https://www.behance.net/gallery/62372907/Word-Ballon-concept)
   * Alvin
   * Thamare
   * Kevin
