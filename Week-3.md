@@ -1,6 +1,6 @@
   * Hannah
   * Natasha
-  * Amali
+  * Amali [Frame PG94](https://aroxanac.tumblr.com)
   * Xiu Ming
   * Aaron
   * Danielle
