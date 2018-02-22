@@ -18,3 +18,4 @@
   * Alejandra [Frame](https://groncha23.tumblr.com/post/171149174885)
   * Jieyun
   * Cheryl [Favorite Frame](https://medium.com/@cherylgreenman/page-121-favorite-image-of-a-frame-from-understanding-comics-6de69ee06658)
+  * Yunzhao [Frame](https://www.dropbox.com/s/qikrtopgcg0wvck/Understanding%20Comics%20%28The%20Invisible%20Art%29%20By%20Scott%20McCloud.jpg?dl=0)
