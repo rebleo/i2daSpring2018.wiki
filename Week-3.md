@@ -8,7 +8,7 @@
   * Danis
   * Gonzalo [Image frame](https://gonzalo1621.tumblr.com/post/170949142798)
   * Rebecca
-  * Christina
+  * Christina [Favorite Page] (https://cdn-images-1.medium.com/max/800/1*JJA12OqTcuARP8P4-4twWg.png)
   * Radiya
   * Robert
   * Sam [word balloon](https://www.behance.net/gallery/62372907/Word-Ballon-concept)
