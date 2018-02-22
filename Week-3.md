@@ -4,7 +4,8 @@
   * Xiu Ming
   * Aaron
   * Danielle
-  * Eryca ![My frame](https://78.media.tumblr.com/536744137aff01b3d270b9ab32906afc/tumblr_p4khgaGEDB1x55cyao1_500.gif)
+  * Eryca ![My frame} 
+ (https://78.media.tumblr.com/536744137aff01b3d270b9ab32906afc/tumblr_p4khgaGEDB1x55cyao1_500.gif
   * Danis
   * Gonzalo [Image frame](https://gonzalo1621.tumblr.com/post/170949142798)
   * Rebecca
