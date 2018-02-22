@@ -12,7 +12,7 @@
   * Robert
   * Sam [word balloon](https://www.behance.net/gallery/62372907/Word-Ballon-concept)
   * Alvin
-  * Thamare [eye](http://s18df.blogspot.com/2018/02/blog-post_22.html)
+  * Thamare [eye](http://trejouis.blogspot.com/2018/02/blog-post.html)
   * Kevin
   * Alejandra [Frame](https://groncha23.tumblr.com/post/171149174885)
   * Jieyun [frame](https://wordpress.com/post/jx400343878.wordpress.com/13)    [Image From the film](https://jx400343878.wordpress.com/2018/02/22/image-from-the-film-i-watch/)
