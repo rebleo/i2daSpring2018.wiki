@@ -3,7 +3,7 @@
   * Amali [Frame PG94](https://aroxanac.tumblr.com)
   * Xiu Ming
   * Aaron
-  * Danielle [favorite frame] https://daniellefrancablog.wordpress.com/2018/02/22/284/
+  * Danielle https://daniellefrancablog.wordpress.com/2018/02/22/284/
   * Eryca [My Page](https://78.media.tumblr.com/536744137aff01b3d270b9ab32906afc/tumblr_p4khgaGEDB1x55cyao1_500.gif)
   * Danis [FAVORITE FRAME](https://danismarisela.tumblr.com/image/171175135671)
   * Gonzalo [Image frame](https://gonzalo1621.tumblr.com/post/170949142798)
