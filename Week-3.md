@@ -13,7 +13,7 @@
   * Sam [word balloon](https://www.behance.net/gallery/62372907/Word-Ballon-concept)
   * Alvin
   * Thamare [eye](http://trejouis.blogspot.com/2018/02/blog-post.html)
-  * Kevin
+  * Kevin[Icon](https://kevinartstudios.com/animationblog/index.php/2018/02/22/understanding-comics/)
   * Alejandra [Frame](https://groncha23.tumblr.com/post/171149174885)
   * Jieyun [frame](https://wordpress.com/post/jx400343878.wordpress.com/13)    [Image From the film](https://jx400343878.wordpress.com/2018/02/22/image-from-the-film-i-watch/)
   * Cheryl [Favorite Frame](https://medium.com/@cherylgreenman/page-121-favorite-image-of-a-frame-from-understanding-comics-6de69ee06658)
