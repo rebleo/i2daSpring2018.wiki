@@ -17,3 +17,4 @@
   * Kevin
   * Alejandra
   * Jieyun
+  * Cheryl [Favorite Frame](https://medium.com/@cherylgreenman/page-121-favorite-image-of-a-frame-from-understanding-comics-6de69ee06658)
