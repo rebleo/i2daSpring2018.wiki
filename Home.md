@@ -6,7 +6,7 @@
 ### 
 Post a link to your self portrait. 
   * Hannah
-  * Sam ![picture of me](https://mir-cdn.behance.net/v1/rendition/project_modules/1400/3d83dd61891085.5a7cfe496ad75.jpg)
+  * Sam![Picture of Me](https://www.behance.net/gallery/62417361/self-portrait?)
   * Natasha![](https://i0.wp.com/natashaarias.files.wordpress.com/2018/02/img_2431.png?ssl=1&w=450)
   * Amali ![](https://preview.ibb.co/fAHn0c/self_portrait.jpg)
   * Xiu Ming
