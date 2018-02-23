@@ -1,4 +1,5 @@
 (Now in random not alphabetical order!)
+Post a screenshot or image from an animated film, television show or online graphic you watched this week.
   * Natasha
   * Alvin 
   * Aaron
