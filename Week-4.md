@@ -1,3 +1,4 @@
+(now in random not alphabetical order!)
   * Hannah
   * Natasha
   * Amali
@@ -5,9 +6,9 @@
   * Aaron
   * Danielle
   * Eryca
+  * Cheryl
   * Danis
   * Gonzalo
-  * Rebecca
   * Christina
   * Radiya
   * Robert
