@@ -6,7 +6,7 @@
   * Amali [Tumblr Link](https://aroxanac.tumblr.com)
   * Xiu Ming [Color](https://drive.google.com/drive/my-drive)
   * Aaron [splash jump GIF](https://drive.google.com/file/d/1E6am89TXBHsX-B4thk9J-OyysZ6OFv0U/view?usp=sharing)
-  * Danielle
+  * Danielle [GIF](/Users/dfranca100/Desktop/kika.gif)
   * Sam [Tree Cycle](https://www.behance.net/gallery/62068929/tree-cycle)
   * Eryca [Hand](https://www.tumblr.com/blog/sheiserycatalia)
   * Danis [City Lights](https://danismarisela.tumblr.com/image/170912264041)
