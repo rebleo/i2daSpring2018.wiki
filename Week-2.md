@@ -8,7 +8,7 @@
   * Aaron [splash jump GIF](https://drive.google.com/file/d/1E6am89TXBHsX-B4thk9J-OyysZ6OFv0U/view?usp=sharing)
   * Danielle [Dog and Food](/Users/dfranca100/Desktop/kika.gif)
   * Sam [Tree Cycle](https://www.behance.net/gallery/62068929/tree-cycle)
-  * Eryca [Hand](https://www.tumblr.com/blog/sheiserycatalia)
+  * Eryca [Hand](https://sheiserycatalia.tumblr.com)
   * Danis [City Lights](https://danismarisela.tumblr.com/image/170912264041)
   * Gonzalo [I Have The Power!!!](https://gonzalo1621.tumblr.com/post/170819677388/i-have-the-power)
   * Rebecca - [The Title of My Project](http://oldobjectsnewideas.com/ida/undrstndg.gif)
