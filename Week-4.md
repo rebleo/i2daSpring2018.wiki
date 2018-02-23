@@ -1,20 +1,21 @@
-(now in random not alphabetical order!)
-  * Hannah
+(Now in random not alphabetical order!)
   * Natasha
-  * Amali
-  * Xiu Ming
+  * Alvin 
   * Aaron
-  * Danielle
-  * Eryca
-  * Cheryl
-  * Danis
+  * Christina 
   * Gonzalo
-  * Christina
+  * Xiu Ming
   * Radiya
+  * Danielle
+  * Jieyun
+  * Hannah
+  * Alejandra
+  * Danis
+  * Kevin
   * Robert
   * Sam
-  * Alvin
+  * Eryca
   * Thamare
-  * Kevin
-  * Alejandra
-  * Jieyun
+  * Amali
+  * Cheryl
+  * Yunzhao
