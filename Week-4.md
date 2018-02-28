@@ -9,7 +9,7 @@ Post a screenshot or image from an animated film, television show or online grap
   * Radiya
   * Danielle
   * Jieyun
-  * Hannah [Crash Course](hai2daspring2018.wordpress.com/2018/02/28/week-4-screenshot-of-web-graphic/)
+  * Hannah [Screenshot](hai2daspring2018.wordpress.com/2018/02/28/week-4-screenshot-of-web-graphic/)
   * Alejandra
   * Danis
   * Kevin
