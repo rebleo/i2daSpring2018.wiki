@@ -14,7 +14,7 @@ Post a screenshot or image from an animated film, television show or online grap
   * Danis
   * Kevin
   * Robert
-  * Sam
+  * Sam ![Wrath](https://www.behance.net/gallery/62639731/screenshot)
   * Eryca
   * Thamare
   * Amali
