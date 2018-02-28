@@ -1,6 +1,6 @@
 (Now in random not alphabetical order!)
 Post a screenshot or image from an animated film, television show or online graphic you watched this week.
-  * Natasha![Screenshot](https://i2.wp.com/natashaarias.files.wordpress.com/2018/02/screenshot-animation-natashaarias.jpg?ssl=1&w=450)
+  * Natasha![Screenshot](https://wordpress.com/post/natashaarias.wordpress.com/36)
   * Alvin 
   * Aaron
   * Christina 
