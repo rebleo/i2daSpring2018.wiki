@@ -1,6 +1,6 @@
 (Now in random not alphabetical order!)
 Post a screenshot or image from an animated film, television show or online graphic you watched this week.
-  * Natasha![Screenshot](https://wordpress.com/post/natashaarias.wordpress.com/36)
+  * Natasha![Screenshot](https://natashaarias.wordpress.com/2018/02/28/screenshot-of-the-animated-short-look-at-me-by-hui-kai-su/)
   * Alvin 
   * Aaron
   * Christina 
