@@ -4,7 +4,7 @@ Post a screenshot or image from an animated film, television show or online grap
   * Alvin 
   * Aaron
   * Christina 
-  * Gonzalo
+  * Gonzalo [Zero](https://gonzalo1621.tumblr.com/post/171402682363/zero)
   * Xiu Ming
   * Radiya
   * Danielle
