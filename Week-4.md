@@ -10,7 +10,7 @@ Post a screenshot or image from an animated film, television show or online grap
   * Danielle
   * Jieyun
   * Hannah [Screenshot](https://hai2daspring2018.wordpress.com/2018/02/28/week-4-screenshot-of-web-graphic//)
-  * Alejandra
+  * Alejandra [Bob's Burgers](https://groncha23.tumblr.com/post/171421463130/bobs-burguers-tina-rannosaurus-wreks-season-3)
   * Danis [Archer](https://danismarisela.tumblr.com/image/171419224841)
   * Kevin [Judge Morty](https://kevinartstudios.com/animationblog/index.php/2018/03/01/judge-morty-state-of-georgia-vs-rick-allen/)
   * Robert
