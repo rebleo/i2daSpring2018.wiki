@@ -4,7 +4,7 @@ Post a screenshot or image from an animated film, television show or online grap
   * Alvin - ![Proud Family](https://alvinprophete.files.wordpress.com/2018/03/screenshot_20180301-175822.jpg)
   * Aaron 
   * Christina [screenshot](https://cdn-images-1.medium.com/max/800/1*niuzPJJm3CRiLY0bggYrfw.png)
-  * Gonzalo [Zero](https://gonzalo1621.tumblr.com/post/171402682363/zero)
+  * Gonzalo [Zero](https://gonzalo1621.tumblr.com/post/171402682363/zero) + [Zero (full length)](https://www.youtube.com/watch?v=LOMbySJTKpg)
   * Xiu Ming [Scooby Doo](https://xiuminga.wixsite.com/mysite)
   * Radiya [lilo and stitch](https://78.media.tumblr.com/a9c67b195d1772841c1482c9f0333ff9/tumblr_p4xohsGNSr1w0obsfo1_500.gif)
   * Danielle
