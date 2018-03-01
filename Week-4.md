@@ -19,5 +19,5 @@ Post a screenshot or image from an animated film, television show or online grap
   * Thamare [avatar last air bender](http://pixa.club/en/avatar-the-last-airbender/season-3/epizod-sozins-comet-part-4-avatar-aang)
   * Amali [Pacman and the Ghostly Adventures](https://aroxanac.tumblr.com)
   * Cheryl [Film Screenshot](https://medium.com/@cherylgreenman/week-4-screenshot-of-film-77f1f1bbbd2b) + [Full Video](https://www.youtube.com/watch?v=DMMPYkRrd4o)
-  * Yunzhao [Luffy fighting for his squad] (https://www.dropbox.com/s/rq0ubvt1agcw06h/1519946970063.jpg?dl=0)
+  * Yunzhao [Luffy fighting for his squad](https://www.dropbox.com/s/rq0ubvt1agcw06h/1519946970063.jpg?dl=0)
   * Rebecca [jkl](http://oldobjectsnewideas.com/jkl.JPG)
