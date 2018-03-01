@@ -3,7 +3,7 @@ Post a screenshot or image from an animated film, television show or online grap
   * Natasha ["Look at Me"](https://natashaarias.wordpress.com/2018/02/28/screenshot-of-the-animated-short-look-at-me-by-hui-kai-su)
   * Alvin 
   * Aaron
-  * Christina 
+  * Christina [screenshot](https://cdn-images-1.medium.com/max/800/1*niuzPJJm3CRiLY0bggYrfw.png)
   * Gonzalo [Zero](https://gonzalo1621.tumblr.com/post/171402682363/zero)
   * Xiu Ming
   * Radiya
