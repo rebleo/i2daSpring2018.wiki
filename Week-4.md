@@ -16,7 +16,7 @@ Post a screenshot or image from an animated film, television show or online grap
   * Robert [Bob's Burger] (https://runico1219.tumblr.com/)
   * Sam [wrath](https://www.behance.net/gallery/62639731/screenshot)
   * Eryca [Boss Baby](http://schoolmum.net/wp-content/uploads/2017/03/maxresdefault.jpg)
-  * Thamare [avatar last air bender](http://pixa.club/en/avatar-the-last-airbender/season-1/epizod-the-siege-of-the-north-part-2)
+  * Thamare [Avatar the last airbender](http://pixa.club/en/avatar-the-last-airbender/season-1/epizod-the-siege-of-the-north-part-2)
   * Amali [Pacman and the Ghostly Adventures](https://aroxanac.tumblr.com)
   * Cheryl [Film Screenshot](https://medium.com/@cherylgreenman/week-4-screenshot-of-film-77f1f1bbbd2b)
   * Yunzhao
