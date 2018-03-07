@@ -1,6 +1,6 @@
 Stop Motion Projects:
   * Aaron, Gonzalo + Yunzhao (Martin)
-  * Eryca, Thamare + XiuMing (The Green Balloon)[https://vimeo.com/258984792]
+  * Eryca, Thamare + XiuMing [The Green Balloon](https://vimeo.com/258984792)
   * Cheryl, Danis, Natasha + Robert
   * Alejandra, Christina + JieYun
   * Amail, Danielle, Kevin + Radiya
