@@ -1,6 +1,6 @@
 Stop Motion Projects:
   * Aaron, Gonzalo + Yunzhao (Martin)
-  * Eryca, Themare + XiuMing
+  * Eryca, Thamare + XiuMing
   * Cheryl, Danis, Natasha + Robert
   * Alejandra, Christina + JieYun
   * Amail, Danielle, Kevin + Radiya
