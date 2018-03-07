@@ -1,7 +1,8 @@
 Stop Motion Projects:
   * Aaron, Gonzalo + Yunzhao (Martin)
   * Eryca, Thamare + XiuMing [The Green Balloon](https://vimeo.com/258984792)
-  * Cheryl, Danis, Natasha + Robert [The Butterfly Pathomoody Merry Metamorphosis](https://vimeo.com/259042618)  * Alejandra, Christina + JieYun
+  * Cheryl, Danis, Natasha + Robert [The Butterfly Pathomoody Merry Metamorphosis](https://vimeo.com/259042618)  
+  * Alejandra, Christina + JieYun
   * Amail, Danielle, Kevin + Radiya
   * Alvin, Hannah + Sam
 
