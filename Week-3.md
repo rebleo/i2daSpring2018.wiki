@@ -1,7 +1,7 @@
   * Hannah [Favorite Frame](https://hai2daspring2018.wordpress.com/2018/02/22/week-3-favorite-frame/)
   * Natasha [See...](https://natashaarias.wordpress.com)
   * Amali [Frame PG94](https://aroxanac.tumblr.com)
-  * Xiu Ming
+  * Xiu Ming [Favorite Frame](https://xiuminga.wixsite.com/mysite)
   * Aaron
   * Danielle [Frame Shot](https://daniellefrancablog.wordpress.com/2018/02/22/284/)
   * Eryca [My Page](https://78.media.tumblr.com/536744137aff01b3d270b9ab32906afc/tumblr_p4khgaGEDB1x55cyao1_500.gif)
