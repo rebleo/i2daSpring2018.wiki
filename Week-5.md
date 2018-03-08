@@ -19,7 +19,7 @@ Please post your Sketchbook Images by your name:
   * Jieyun[My sketches](https://jx400343878.wordpress.com)
   * Hannah
   * Alejandra [Subway](https://groncha23.tumblr.com/post/171649900900/it-takes-me-2-hours-to-get-to-school)
-  * Danis
+  * Danis [Girl Sketch](https://danismarisela.tumblr.com/image/171670273021)
   * Kevin [Pringles](https://vimeo.com/259112610)[Mr.Ringle](https://vimeo.com/259239335)
   * Robert
   * Sam [Goku Sketch](https://www.behance.net/gallery/62969273/Goku-Sketch)
