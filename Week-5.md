@@ -9,7 +9,7 @@ Stop Motion Projects:
 (Now in random not alphabetical order!)
 Please post your Sketchbook Images by your name:
   * Natasha
-  * Alvin [Random Sketches](https://wordpress.com/post/alvinprophete.wordpress.com/29)
+  * Alvin [Random Sketches](https://alvinprophete.wordpress.com/2018/03/08/some-sketchbook-images/)
   * Aaron
   * Christina 
   * Gonzalo
