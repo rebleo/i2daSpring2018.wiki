@@ -3,7 +3,7 @@ Stop Motion Projects:
   * Eryca, Thamare + XiuMing [The Green Balloon](https://vimeo.com/258984792)
   * Cheryl, Danis, Natasha + Robert [The Butterfly Pathomoody Merry Metamorphosis](https://vimeo.com/259042618)  
   * Alejandra, Christina + JieYun
-  * Amail, Danielle, Kevin + Radiya
+  * Amail, Danielle, Kevin + Radiya [Pringles](https://vimeo.com/259112610)
   * Alvin, Hannah + Sam [Alto The Megaphone](https://vimeo.com/259110098)
 
 (Now in random not alphabetical order!)
