@@ -2,7 +2,7 @@ Stop Motion Projects:
   * Aaron, Gonzalo + Yunzhao (Martin) [The Things We Do For Love](https://vimeo.com/259205134)
   * Eryca, Thamare + XiuMing [The Green Balloon](https://vimeo.com/258984792)
   * Cheryl, Danis, Natasha + Robert [The Butterfly Pathomoody Merry Metamorphosis](https://vimeo.com/259042618)  
-  * Alejandra, Christina + JieYun
+  * Alejandra, Christina + JieYun[A Dreaming Pig](https://vimeo.com/259226419)
   * Amail, Danielle, Kevin + Radiya [Pringles](https://vimeo.com/259112610)
   * Alvin, Hannah + Sam [Alto The Megaphone](https://vimeo.com/259110098)
 
