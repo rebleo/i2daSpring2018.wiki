@@ -3,7 +3,7 @@ Stop Motion Projects:
   * Eryca, Thamare + XiuMing [The Green Balloon](https://vimeo.com/258984792)
   * Cheryl, Danis, Natasha + Robert [The Butterfly Pathomoody Merry Metamorphosis](https://vimeo.com/259042618)  
   * Alejandra, Christina + JieYun[A Dreaming Pig](https://vimeo.com/259226419)
-  * Amail, Danielle, Kevin + Radiya [Mr.Ringle](https://vimeo.com/259239335)
+  * Amail, Danielle, Kevin + Radiya [Pringles](https://vimeo.com/259112610)[Mr.Ringle](https://vimeo.com/259239335)
   * Alvin, Hannah + Sam [Alto The Megaphone](https://vimeo.com/259248542)
 
 (Now in random not alphabetical order!)
@@ -24,7 +24,7 @@ Please post your Sketchbook Images by your name:
   * Robert
   * Sam [Goku Sketch](https://www.behance.net/gallery/62969273/Goku-Sketch)
   * Eryca
-  * Thamare
+  * Thamare [sketches](http://trejouis.blogspot.com/2018/03/blog-post.html)
   * Amali [Sketches](https://aroxanac.tumblr.com)
   * Cheryl [My Sketchbook Images](https://medium.com/@cherylgreenman/week-5-my-sketchbook-images-1d6ea4e086b4)
   * Yunzhao [sketch](https://www.dropbox.com/s/he1dmvidaqkxzg7/IMG_8878%E5%89%AF%E6%9C%AC.jpg?dl=0)
