@@ -15,12 +15,12 @@ Please post your Sketchbook Images by your name:
   * Gonzalo [wolf] (https://gonzalo1621.tumblr.com/)
   * Xiu Ming [Sketch](https://xiuminga.wixsite.com/mysite)
   * Radiya
-  * Danielle [sketches]
+  * Danielle [sketches](https://drive.google.com/drive/folders/0B02pCPGiF3LBWVd6Ni1xNm0xRjQ)(https://drive.google.com/drive/folders/0B02pCPGiF3LBWVd6Ni1xNm0xRjQ)
   * Jieyun[My sketches](https://jx400343878.wordpress.com)
   * Hannah
   * Alejandra [Subway](https://groncha23.tumblr.com/post/171649900900/it-takes-me-2-hours-to-get-to-school)
   * Danis [Girl Sketch](https://danismarisela.tumblr.com/image/171670273021)
-  * Kevin [Pringles](https://vimeo.com/259112610)[Mr.Ringle](https://vimeo.com/259239335)
+  * Kevin 
   * Robert
   * Sam [Goku Sketch](https://www.behance.net/gallery/62969273/Goku-Sketch)
   * Eryca
