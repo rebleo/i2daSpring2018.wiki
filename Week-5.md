@@ -12,7 +12,7 @@ Please post your Sketchbook Images by your name:
   * Alvin [Random Sketches](https://alvinprophete.wordpress.com/2018/03/08/some-sketchbook-images/)
   * Aaron
   * Christina 
-  * Gonzalo
+  * Gonzalo [wolf] (https://gonzalo1621.tumblr.com/)
   * Xiu Ming
   * Radiya
   * Danielle
