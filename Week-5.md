@@ -26,5 +26,5 @@ Please post your Sketchbook Images by your name:
   * Eryca
   * Thamare
   * Amali [Sketches](https://aroxanac.tumblr.com)
-  * Cheryl
+  * Cheryl [My Sketchbook Images](https://medium.com/@cherylgreenman/week-5-my-sketchbook-images-1d6ea4e086b4)
   * Yunzhao
