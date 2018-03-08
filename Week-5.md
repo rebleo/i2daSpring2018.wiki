@@ -11,7 +11,7 @@ Please post your Sketchbook Images by your name:
   * Natasha [Sketches](https://wordpress.com/post/natashaarias.wordpress.com/42)
   * Alvin [Random Sketches](https://alvinprophete.wordpress.com/2018/03/08/some-sketchbook-images/)
   * Aaron [Sketches](http://adartsblog.tumblr.com/post/171667370358/random-sketches)
-  * Christina [sketches](https://cdn-images-1.medium.com/max/800/1*fEH4nfk8L7_6EPxVbnnMEw.jpeg)
+  * Christina [sketch](https://cdn-images-1.medium.com/max/800/1*fEH4nfk8L7_6EPxVbnnMEw.jpeg)
   * Gonzalo [wolf] (https://gonzalo1621.tumblr.com/)
   * Xiu Ming [Sketch](https://xiuminga.wixsite.com/mysite)
   * Radiya
