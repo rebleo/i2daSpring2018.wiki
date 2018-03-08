@@ -13,7 +13,7 @@ Please post your Sketchbook Images by your name:
   * Aaron [Sketches](http://adartsblog.tumblr.com/post/171667370358/random-sketches)
   * Christina 
   * Gonzalo [wolf] (https://gonzalo1621.tumblr.com/)
-  * Xiu Ming
+  * Xiu Ming [Sketch](https://xiuminga.wixsite.com/mysite)
   * Radiya
   * Danielle
   * Jieyun[My sketches](https://jx400343878.wordpress.com)
