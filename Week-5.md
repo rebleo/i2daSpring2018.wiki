@@ -5,6 +5,7 @@ Stop Motion Projects:
   * Alejandra, Christina + JieYun[A Dreaming Pig](https://vimeo.com/259226419)
   * Amail, Danielle, Kevin + Radiya [Pringles](https://vimeo.com/259112610)[Mr.Ringle](https://vimeo.com/259239335)
   * Alvin, Hannah + Sam [Alto The Megaphone](https://vimeo.com/259110098)
+[Alto The Megaphone](https://vimeo.com/259248542)
 
 (Now in random not alphabetical order!)
 Please post your Sketchbook Images by your name:
