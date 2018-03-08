@@ -25,6 +25,6 @@ Please post your Sketchbook Images by your name:
   * Sam
   * Eryca
   * Thamare
-  * Amali
+  * Amali [Sketches](https://aroxanac.tumblr.com)
   * Cheryl
   * Yunzhao
