@@ -8,7 +8,7 @@ Stop Motion Projects:
 
 (Now in random not alphabetical order!)
 Please post your Sketchbook Images by your name:
-  * Natasha [Sketches](natashaarias.wordpress.com)
+  * Natasha [Sketches](http://wordpress.com/natashaarias)
   * Alvin [Random Sketches](https://alvinprophete.wordpress.com/2018/03/08/some-sketchbook-images/)
   * Aaron [Sketches](http://adartsblog.tumblr.com/post/171667370358/random-sketches)
   * Christina [sketch](https://cdn-images-1.medium.com/max/800/1*fEH4nfk8L7_6EPxVbnnMEw.jpeg)[sketch 2](https://cdn-images-1.medium.com/max/800/1*i1SHgPwTNF67LzYZlHAkSA.jpeg)
