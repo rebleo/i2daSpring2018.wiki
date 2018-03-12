@@ -4,7 +4,7 @@ Stop Motion Projects:
   * Cheryl, Danis, Natasha + Robert [The Butterfly Pathomoody Merry Metamorphosis](https://vimeo.com/259042618)  
   * Alejandra, Christina + JieYun [A Dreaming Pig](https://vimeo.com/259226419)
   * Amalia, Danielle, Kevin + Radiya [Mr.Ringle](https://vimeo.com/259239335) Title Cards OR [The Adventure of Mr.Ringle](https://vimeo.com/259112610)
-  * Alvin, Hannah + Sam [Alto The Megaphone](https://vimeo.com/259248542)[Alto The Megaphone revised version](https://vimeo.com/259629066)
+  * Alvin, Hannah + Sam [Alto The Megaphone](https://vimeo.com/259248542) [Alto The Megaphone revised version](https://vimeo.com/259629066)
 
 (Now in random not alphabetical order!)
 Please post your Sketchbook Images by your name:
