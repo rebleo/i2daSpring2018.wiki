@@ -14,7 +14,7 @@ Please post your screenshot:
   * Danis
   * Kevin
   * Robert
-  * Sam ![good being good](https://www.behance.net/gallery/63188287/The-Little-Island-Screenshot)
+  * Sam [good being good](https://www.behance.net/gallery/63188287/The-Little-Island-Screenshot)
   * Eryca
   * Thamare
   * Amali
