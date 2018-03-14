@@ -17,6 +17,6 @@ Please post your screenshot:
   * Sam [good being good](https://www.behance.net/gallery/63188287/The-Little-Island-Screenshot) In the scene we see the little men with the idea of good. When the naked female character enters the scene and tries to seduce him by shaking her hips, he slowly turns around and theres a pause of both movement and sound. The next action is the little men removing the symbol that was covering the lower front of his body and places it on the hips of the naked woman covering her and he then pushes her away in a sudden motion. The scene really captured the characters essence of being good in a funny and cute way.    
   * Eryca
   * Thamare [Transformation](http://trejouis.blogspot.com/2018/03/transformation.html)In this scene we see one of the three character trasform into a different character. The transformation was so smooth and balance. 
-  * Amali [15:24](https://aroxanac.tumblr.com)
+  * Amali [15:24](https://aroxanac.tumblr.com) The transformation of an argument between these two characters was humorous because in the moment of screen shooting the transformation you see how within ONE single second along can change and a lot can make the transformation more smoother of their mouths, to even their reactions was interesting to me. 
   * Cheryl
   * Yunzhao
