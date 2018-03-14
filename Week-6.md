@@ -16,7 +16,7 @@ Please post your screenshot:
   * Robert
   * Sam [good being good](https://www.behance.net/gallery/63188287/The-Little-Island-Screenshot) In the scene we see the little men with the idea of good. When the naked female character enters the scene and tries to seduce him by shaking her hips, he slowly turns around and theres a pause of both movement and sound. The next action is the little men removing the symbol that was covering the lower front of his body and places it on the hips of the naked woman covering her and he then pushes her away in a sudden motion. The scene really captured the characters essence of being good in a funny and cute way.    
   * Eryca
-  * Thamare [Transformation](http://trejouis.blogspot.com/2018/03/transformation.html)
+  * Thamare [Transformation](http://trejouis.blogspot.com/2018/03/transformation.html)In this scene we see one of the three character trasform into a different character. The transformation was so smooth and balance. 
   * Amali
   * Cheryl
   * Yunzhao
