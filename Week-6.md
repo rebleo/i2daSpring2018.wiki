@@ -1,6 +1,8 @@
 (Now in random not alphabetical order!)
 Please post your screenshot:
-  * Natasha
+  * Natasha [Frame](https://wordpress.com/post/natashaarias.wordpress.com/53)
+This part of the clip was interesting. Out of the original, simple characters that we see at the beginning, new and different figures emerge. Who would thought that from a tiny little island a whole world of stories and characters could come out.
+
   * Alvin 
   * Aaron
   * Christina 
