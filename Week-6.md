@@ -18,5 +18,5 @@ Please post your screenshot:
   * Eryca
   * Thamare [Transformation](http://trejouis.blogspot.com/2018/03/transformation.html)In this scene we see one of the three character trasform into a different character. The transformation was so smooth and balance. 
   * Amali [15:24](https://aroxanac.tumblr.com) The transformation of an argument between these two characters was humorous because in the moment of screen shooting the transformation you see how within ONE single second along can change and a lot can make the transformation more smoother of their mouths, to even their reactions was interesting to me. 
-  * Cheryl
+  * Cheryl [11:49] (https://medium.com/@cherylgreenman/week-6-screenshot-additional-screenshots-11470fa258aa) In this scene, one of the characters transforms into a flower. Three screenshots have been posted to show the individual frames of this transformation. In these screenshots, the character plays a flute around flowers, and then transforms into a flower himself. Richard Williams did a great job making this film and his transformations were well done. 
   * Yunzhao
