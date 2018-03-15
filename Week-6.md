@@ -11,7 +11,7 @@ Please post your screenshot:
   * Jieyun
   * Hannah [11:00](https://hai2daspring2018.wordpress.com/2018/03/15/week-6/) This scene cuts to a figure dancing in a cave painting aestethic. It's interesting how he took this ancient art form and animated it into a beautiful sequence of movement.
   * Alejandra
-  * Danis
+  * Danis[Twirls](https://danismarisela.tumblr.com/image/171897847701) This scene uses color to express conflict red-warm v. blue-cool. The audio really set the scene, every time the subject was tossed in the air it made an ascending-descending wind sound, and when the subject hit the ground, toms would hit.
   * Kevin
   * Robert
   * Sam [good being good](https://www.behance.net/gallery/63188287/The-Little-Island-Screenshot) In the scene we see the little men with the idea of good. When the naked female character enters the scene and tries to seduce him by shaking her hips, he slowly turns around and theres a pause of both movement and sound. The next action is the little men removing the symbol that was covering the lower front of his body and places it on the hips of the naked woman covering her and he then pushes her away in a sudden motion. The scene really captured the characters essence of being good in a funny and cute way.    
