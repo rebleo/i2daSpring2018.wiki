@@ -5,7 +5,7 @@ This part of the clip was interesting. Out of the original, simple characters th
 
   * Alvin 
   * Aaron
-  * Christina 
+  * Christina [frame](https://cdn-images-1.medium.com/max/800/1*cFehFAU5kRFbv2vpfZXXWA.png) The reason why i chose this scene is because up until this moment truth, good and beauty have been expressing their ideas but then good and beauty clash. In this moment when they clash, instead of being two separate monsters, they merge into one which can be seen from how the profiles of their mouths looks like one giant mouth.
   * Gonzalo [frames](https://gonzalo1621.tumblr.com/)This scene showed the many frames that were used to make the up and down motion. I found it interesting that within frames, multiple movements are happening at the same time to show the illusion that the movement is going fast.
   * Xiu Ming
   * Radiya
