@@ -4,7 +4,7 @@ Please post your screenshot:
   * Alvin 
   * Aaron
   * Christina 
-  * Gonzalo
+  * Gonzalo [frames](https://gonzalo1621.tumblr.com/)This scene showed the many frames that were used to make the up and down motion. I found it interesting that within frames, multiple movements are happening at the same time to show the illusion that the movement is going fast.
   * Xiu Ming
   * Radiya
   * Danielle
