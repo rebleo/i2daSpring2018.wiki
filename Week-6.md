@@ -3,7 +3,7 @@ Please post your screenshot:
   * Natasha [29.04](https://wordpress.com/post/natashaarias.wordpress.com/53)
 This part of the clip was interesting. Out of the original, simple characters that we see at the beginning, new and different figures emerge. Who would thought that from a tiny little island a whole world of stories and characters could come out.
 
-  * Alvin 
+  * Alvin [24:42](https://alvinprophete.wordpress.com/2018/03/15/the-little-island-caps/#jp-carousel-34) I liked the transition from the "Beauty" character to a warrior with a bow & arrow.
   * Aaron
   * Christina [frame](https://cdn-images-1.medium.com/max/800/1*cFehFAU5kRFbv2vpfZXXWA.png) The reason why i chose this scene is because up until this moment truth, good and beauty have been expressing their ideas but then good and beauty clash. In this moment when they clash, instead of being two separate monsters, they merge into one which can be seen from how the profiles of their mouths looks like one giant mouth.
   * Gonzalo [frames](https://gonzalo1621.tumblr.com/)This scene showed the many frames that were used to make the up and down motion. I found it interesting that within frames, multiple movements are happening at the same time to show the illusion that the movement is going fast.
