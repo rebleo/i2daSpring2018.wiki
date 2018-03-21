@@ -16,7 +16,7 @@ Please post your screenshot:
   * Sam
   * Eryca
   * Thamare
-  * Amali
+  * Amali [Lightness & Color ](https://aroxanac.tumblr.com)
   * Cheryl
   * Yunzhao
   * Natasha
