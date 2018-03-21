@@ -13,7 +13,7 @@ Please post your screenshot:
   * Danis
   * Kevin
   * Robert
-  * Sam
+  * Sam [Tiger](https://www.behance.net/gallery/63513363/Tiger-color-adjustments?)
   * Eryca
   * Thamare
   * Amali [Lightness & Color ](https://aroxanac.tumblr.com)
