@@ -15,7 +15,7 @@ Please post your screenshot:
   * Robert
   * Sam [Tiger](https://www.behance.net/gallery/63513363/Tiger-color-adjustments?)
   * Eryca
-  * Thamare [Darline](9http://trejouis.blogspot.com/2018/03/blog-post_21.html)
+  * Thamare [darline](http://trejouis.blogspot.com/2018/03/blog-post_21.html)
   * Amali [Lightness & Color ](https://aroxanac.tumblr.com)
   * Cheryl
   * Yunzhao
