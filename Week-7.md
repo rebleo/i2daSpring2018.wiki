@@ -17,6 +17,6 @@ Please post your screenshot:
   * Eryca
   * Thamare [darline](http://trejouis.blogspot.com/2018/03/blog-post_21.html)
   * Amali [Lightness & Color ](https://aroxanac.tumblr.com)
-  * Cheryl [Stature of Liberty](https://medium.com/@cherylgreenman/week-7-documented-rgb-changes-in-the-statue-of-liberty-picture-60668a97464f)
+  * Cheryl [Statue of Liberty](https://medium.com/@cherylgreenman/week-7-documented-rgb-changes-in-the-statue-of-liberty-picture-60668a97464f)
   * Yunzhao
   * Natasha
