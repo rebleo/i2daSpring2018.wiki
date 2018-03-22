@@ -2,7 +2,7 @@
 Please post your screenshot:
   * Alvin 
   * Aaron
-  * Christina 
+  * Christina [Edited Photo] (https://medium.com/@cmarin797/editted-photo-b8424f2e28ee)
   * Gonzalo [Image](https://gonzalo1621.tumblr.com/post/172108132043/after-playing-with-the-hue-and-saturation-ive)
   * Xiu Ming
   * Radiya
