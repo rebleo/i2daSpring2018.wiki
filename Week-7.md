@@ -8,7 +8,7 @@ Please post your screenshot:
   * Radiya
   * Danielle
   * Jieyun
-  * Hannah
+  * Hannah [Color Correction](https://wordpress.com/post/hai2daspring2018.wordpress.com/26)
   * Alejandra
   * Danis
   * Kevin
