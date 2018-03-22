@@ -19,4 +19,4 @@ Please post your screenshot:
   * Amali [Lightness & Color ](https://aroxanac.tumblr.com)
   * Cheryl [Statue of Liberty](https://medium.com/@cherylgreenman/week-7-documented-rgb-changes-in-the-statue-of-liberty-picture-60668a97464f)
   * Yunzhao [NYC](https://www.dropbox.com/s/t1n55jke6hbmuf4/%E6%9C%AA%E6%A0%87%E9%A2%98-4.jpg?dl=0)
-  * Natasha [Photo Editing ](https://natashaarias.wordpress.com)
+  * Natasha [Ally ](https://natashaarias.wordpress.com)
