@@ -18,5 +18,5 @@ Please post your screenshot:
   * Thamare [darline](http://trejouis.blogspot.com/2018/03/blog-post_21.html)
   * Amali [Lightness & Color ](https://aroxanac.tumblr.com)
   * Cheryl [Statue of Liberty](https://medium.com/@cherylgreenman/week-7-documented-rgb-changes-in-the-statue-of-liberty-picture-60668a97464f)
-  * Yunzhao
+  * Yunzhao [NYC](https://www.dropbox.com/s/t1n55jke6hbmuf4/%E6%9C%AA%E6%A0%87%E9%A2%98-4.jpg?dl=0)
   * Natasha
