@@ -12,7 +12,7 @@ This part of the clip was interesting. Out of the original, simple characters th
   * Danielle
   * Jieyun [Frame31:16](https://jx400343878.wordpress.com/2018/03/15/the-little-island-screenshoot/)We can see fear in their eyes, because they got trouble. Before this, all of them are thinking they better and stronger than others. They fight each other, made a bigger problem, all three men are scared,finally they turned back to original look. These make remind me how human show be in their life. Nothing is best or strongest.There will be something better and stronger.
   * Hannah [11:00](https://hai2daspring2018.wordpress.com/2018/03/15/week-6/) This scene cuts to a figure dancing in a cave painting aestethic. It's interesting how he took this ancient art form and animated it into a beautiful sequence of movement.
-  * Alejandra
+  * Alejandra [Religion](https://groncha23.tumblr.com/post/172124681520/the-little-island-1811)This frame in specific caught my attention because it reminds me of the way that some people view religious beliefs; if you don't have them as them is wrong. Hence the black figures turning into white and ascending upward or "heaven" depending on personal interpretation. It also sort of resembles a factory; same mold.
   * Danis[Twirls](https://danismarisela.tumblr.com/image/171897847701) This scene uses color to express conflict red-warm v. blue-cool. The audio really set the scene, every time the subject was tossed in the air it made an ascending-descending wind sound, and when the subject hit the ground, toms would hit.
   * Kevin
   * Robert [frame](https://runico1219.tumblr.com)
