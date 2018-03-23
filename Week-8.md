@@ -3,7 +3,7 @@ Please post your screenshot:
   * Alvin 
   * Aaron
   * Christina 
-  * Gonzalo 
+  * Gonzalo [Character logo](https://vimeo.com/261417287)
   * Xiu Ming
   * Radiya
   * Danielle
