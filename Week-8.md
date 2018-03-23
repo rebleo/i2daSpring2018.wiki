@@ -17,6 +17,6 @@ Please post your screenshot:
   * Eryca
   * Thamare 
   * Amali 
-  * Cheryl 
+  * Cheryl [Character & friendly ghost] (https://vimeo.com/261562518)
   * Yunzhao 
   * Natasha
