@@ -1,4 +1,3 @@
-(Now in random not alphabetical order!)
 Please post your AE character animations:
   * Alvin 
   * Aaron
