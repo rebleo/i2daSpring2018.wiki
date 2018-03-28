@@ -14,7 +14,7 @@ Please post your AE character animations:
   * Robert
   * Sam 
   * Eryca
-  * Thamare 
+  * Thamare [character](https://vimeo.com/262206138)
   * Amali 
   * Cheryl 
   * Yunzhao 
