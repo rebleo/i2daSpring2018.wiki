@@ -1,3 +1,4 @@
+ #### Favorite frames from Scott McCloud's [Understanding Comics](https://en.wikipedia.org/wiki/Understanding_Comics) 
   * Hannah [Favorite Frame](https://hai2daspring2018.wordpress.com/2018/02/22/week-3-favorite-frame/)
   * Natasha [See...](https://natashaarias.wordpress.com)
   * Amali [Frame PG94](https://aroxanac.tumblr.com)
