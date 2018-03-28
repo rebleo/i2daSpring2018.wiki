@@ -16,7 +16,7 @@ Please post your AE character animations:
   * Eryca
   * Thamare [Blue](https://vimeo.com/262206138)
   * Amali 
-  * Cheryl 
+  * Cheryl [Toemer & the Friendly Ghost](https://vimeo.com/261668439)
   * Yunzhao 
   * Natasha
 
