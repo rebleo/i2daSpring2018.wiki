@@ -12,7 +12,7 @@ Please post your AE character animations:
   * Danis 
   * Kevin
   * Robert
-  * Sam 
+  * Sam [wobbels](https://vimeo.com/262327016)
   * Eryca
   * Thamare [Blue](https://vimeo.com/262206138)
   * Amali 
