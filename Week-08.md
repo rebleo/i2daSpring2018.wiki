@@ -10,7 +10,7 @@ Please post your AE character animations:
   * Hannah 
   * Alejandra [character animation](https://vimeo.com/262301481)
   * Danis [Character](https://youtu.be/Z0hImKc67NI)  
-  * Kevin
+  * Kevin [character] (https://vimeo.com/262471972)
   * Robert [crazy moment](https://runico1219.tumblr.com)
   * Sam [wobbels](https://vimeo.com/262327016)
   * Eryca [PENTY](https://vimeo.com/262466231)
