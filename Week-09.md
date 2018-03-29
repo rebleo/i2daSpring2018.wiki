@@ -1,4 +1,4 @@
-#### Group 1 - Presentations Week 10 : April 12 
+#### Group 1 - Research Presentations Week 10 : April 12 
   * Danis Cartoon Network Studios
   * Eryca - Disneytoon Studios
   * Sam - ogilvy and mather
@@ -10,7 +10,7 @@
   * Thamare 
   * Kevin
 
-#### Group 2 - Presentations Week 11 : April 19
+#### Group 2 - Research Presentations Week 11 : April 19
  * Aaron
  * Xiu Ming
  * Danielle: 
