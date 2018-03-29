@@ -13,7 +13,7 @@
   * Sam 
   * Eryca
   * Thamare 
-  * Amali 
+  * Amali : Nickelodeon
   * Cheryl 
   * Yunzhao 
   * Natasha
