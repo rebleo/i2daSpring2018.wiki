@@ -11,7 +11,7 @@ Please post your AE character animations:
   * Alejandra [character animation](https://vimeo.com/262301481)
   * Danis [Character](https://youtu.be/Z0hImKc67NI)  
   * Kevin [character] (https://vimeo.com/262471972)
-  * Robert [crazy moment](https://runico1219.tumblr.com)
+  * Robert [character](https://vimeo.com/262471972)
   * Sam [wobbels](https://vimeo.com/262327016)
   * Eryca [PENTY](https://vimeo.com/262466231)
   * Thamare [Blue](https://vimeo.com/262206138)
