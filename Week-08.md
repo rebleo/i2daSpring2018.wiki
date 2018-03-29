@@ -37,7 +37,7 @@ Please post your Sita Sings the Blues screenshots:
   * Sam 
   * Eryca
   * Thamare 
-  * Amali 
+  * Amali [Sita](https://aroxanac.tumblr.com)
   * Cheryl 
   * Yunzhao 
   * Natasha
