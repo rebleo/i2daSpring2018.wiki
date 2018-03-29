@@ -11,10 +11,10 @@
   * Kevin
   * Robert
   * Sam ogilvy and mather
-  * Eryca Disneytoon Studios
+  * Eryca
   * Thamare 
   * Amali : Nickelodeon
-  * Cheryl 
+  * Cheryl DreamWorks Studios 
   * Yunzhao 
   * Natasha
   * Alvin 
