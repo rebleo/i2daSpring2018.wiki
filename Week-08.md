@@ -17,7 +17,7 @@ Please post your AE character animations:
   * Thamare [Blue](https://vimeo.com/262206138)
   * Amali 
   * Cheryl [Character Animation](https://vimeo.com/261668439)
-  * Yunzhao 
+  * Yunzhao [Character Animation](https://www.dropbox.com/s/2uv8hftr8qghsc6/CHARACTER%202.mp4?dl=0)
   * Natasha
 
 Please post your Sita Sings the Blues screenshots:
