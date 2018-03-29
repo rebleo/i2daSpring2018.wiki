@@ -9,7 +9,8 @@ Please post your AE character animations:
   * Jieyun
   * Hannah 
   * Alejandra [character animation](https://vimeo.com/262301481)
-  * Danis [Character](https://youtu.be/Z0hImKc67NI)  * Kevin
+  * Danis [Character](https://youtu.be/Z0hImKc67NI)  
+  * Kevin
   * Robert
   * Sam [wobbels](https://vimeo.com/262327016)
   * Eryca
