@@ -11,13 +11,13 @@
   * Kevin
 
 #### Group 2 - Presentations Week 11 : April 19
-* Aaron
-  * Xiu Ming
-  * Danielle: 
-  * Jieyun
-  * Hannah 
-  * Alejandra
-    * Robert 
-  * Yunzhao 
-  * Natasha
-  * Alvin 
+ * Aaron
+ * Xiu Ming
+ * Danielle: 
+ * Jieyun
+ * Hannah 
+ * Alejandra
+ * Robert 
+ * Yunzhao 
+ * Natasha
+ * Alvin 
