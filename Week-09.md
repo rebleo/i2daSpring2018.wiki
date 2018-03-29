@@ -1,20 +1,22 @@
-  * Aaron
+Group 1 - Presentations Week 10 : April 12 
+  * Danis Cartoon Network Studios
+  * Eryca - Disneytoon Studios
+  * Sam - ogilvy and mather
+  * Amali : Nickelodeon
+  * Cheryl DreamWorks Studios 
   * Christina 
   * Gonzalo
-  * Xiu Ming
   * Radiya
+  * Thamare 
+  * Kevin
+Group 2 - Presentations Week 11 : April 19
+* Aaron
+  * Xiu Ming
   * Danielle: 
   * Jieyun
   * Hannah 
   * Alejandra
-  * Danis Cartoon Network Studios
-  * Kevin
-  * Robert
-  * Sam ogilvy and mather
-  * Eryca- Disneytoon Studios
-  * Thamare 
-  * Amali : Nickelodeon
-  * Cheryl DreamWorks Studios 
+    * Robert 
   * Yunzhao 
   * Natasha
   * Alvin 
