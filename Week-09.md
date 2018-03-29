@@ -7,7 +7,7 @@
   * Jieyun
   * Hannah 
   * Alejandra
-  * Danis 
+  * Danis Cartoon Network Studios
   * Kevin
   * Robert
   * Sam 
