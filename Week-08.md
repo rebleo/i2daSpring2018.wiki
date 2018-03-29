@@ -40,4 +40,4 @@ Please post your Sita Sings the Blues screenshots:
   * Amali [Sita](https://aroxanac.tumblr.com)
   * Cheryl [Works of Art](https://medium.com/@cherylgreenman/week-8-sita-sings-the-blues-c4f6a8a9e3)
   * Yunzhao [Sita Sings the Blues](https://www.dropbox.com/s/it7ovy4qiwvdt5f/WX20180329-145815%402x.png?dl=0)
-  * Natasha [SSTB](https://natashaarias.wordpress.com/2018/03/29/favorite-screenshots-from-sita-sings-the-blues/)
+  * Natasha [SSTB](https://natashaarias.wordpress.com/)
