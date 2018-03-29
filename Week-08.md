@@ -8,7 +8,7 @@ Please post your AE character animations:
   * Danielle
   * Jieyun
   * Hannah 
-  * Alejandra
+  * Alejandra [character animation](https://vimeo.com/262301481)
   * Danis 
   * Kevin
   * Robert
@@ -30,7 +30,7 @@ Please post your Sita Sings the Blues screenshots:
   * Danielle
   * Jieyun
   * Hannah [Sita Sings the Blues](https://hai2daspring2018.wordpress.com/2018/03/29/week-8-sita-sings-the-blues/)
-  * Alejandra
+  * Alejandra 
   * Danis 
   * Kevin
   * Robert
