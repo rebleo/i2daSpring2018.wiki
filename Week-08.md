@@ -29,7 +29,7 @@ Please post your Sita Sings the Blues screenshots:
   * Radiya
   * Danielle
   * Jieyun
-  * Hannah [Sita](https://hai2daspring2018.wordpress.com/2018/03/29/week-8-sita-sings-the-blues/)
+  * Hannah [Sita Sings the Blues](https://hai2daspring2018.wordpress.com/2018/03/29/week-8-sita-sings-the-blues/)
   * Alejandra
   * Danis 
   * Kevin
