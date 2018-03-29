@@ -34,7 +34,7 @@ Please post your Sita Sings the Blues screenshots:
   * Danis 
   * Kevin
   * Robert
-  * Sam 
+  * Sam [favorite scenes](https://www.behance.net/gallery/63817393/sita-sings-the-blues-screenshots?)
   * Eryca
   * Thamare 
   * Amali [Sita](https://aroxanac.tumblr.com)
