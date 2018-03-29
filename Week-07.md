@@ -5,7 +5,7 @@ Please post your screenshot:
   * Christina [Edited Photo](https://medium.com/@cmarin797/editted-photo-b8424f2e28ee)
   * Gonzalo [Image](https://gonzalo1621.tumblr.com/post/172108132043/after-playing-with-the-hue-and-saturation-ive)
   * Xiu Ming
-  * Radiya
+  * Radiya [RGB change](https://radiyaaa.tumblr.com/post/172386120251/pic-1-r-109-g83-b58-pic-2-r110-g74-b52)
   * Danielle
   * Jieyun[Flower shop](https://jx400343878.wordpress.com)
   * Hannah [Color Correction](https://hai2daspring2018.wordpress.com/2018/03/22/week-7-color-correction/)
