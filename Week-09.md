@@ -3,7 +3,7 @@
   * Gonzalo
   * Xiu Ming
   * Radiya
-  * Danielle Dreamworks
+  * Danielle: Dreamworks Studios
   * Jieyun
   * Hannah 
   * Alejandra
