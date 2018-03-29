@@ -21,7 +21,7 @@ Please post your AE character animations:
   * Natasha
 
 Please post your Sita Sings the Blues screenshots:
-  * Alvin 
+  * Alvin [Screens](https://alvinprophete.wordpress.com/2018/03/29/sita-sings-the-blues-moments/)
   * Aaron [screenshot](http://adartsblog.tumblr.com/post/172389894183)
   * Christina [sita screenshots](https://medium.com/@cmarin797/screenshots-of-sita-sings-the-blues-d7c72f67e298)
   * Gonzalo Sita sings the blues 7:00-9:00
