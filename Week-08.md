@@ -1,7 +1,7 @@
 Please post your AE character animations:
   * Alvin 
   * Aaron
-  * Christina 
+  * Christina [character animation](https://vimeo.com/262335866)
   * Gonzalo [Character logo](https://vimeo.com/261417287)
   * Xiu Ming
   * Radiya
