@@ -24,7 +24,7 @@ Please post your Sita Sings the Blues screenshots:
   * Alvin 
   * Aaron
   * Christina 
-  * Gonzalo
+  * Gonzalo Sita sings the blues 7:00-9:00
   * Xiu Ming
   * Radiya
   * Danielle
