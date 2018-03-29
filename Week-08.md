@@ -18,7 +18,7 @@ Please post your AE character animations:
   * Amali 
   * Cheryl [Character Animation](https://vimeo.com/261668439)
   * Yunzhao [Character Animation](https://www.dropbox.com/s/2uv8hftr8qghsc6/CHARACTER%202.mp4?dl=0)
-  * Natasha
+  * Natasha [Jui](https://vimeo.com/262464293)
 
 Please post your Sita Sings the Blues screenshots:
   * Alvin 
