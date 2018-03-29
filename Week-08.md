@@ -1,6 +1,6 @@
 Please post your AE character animations:
   * Alvin 
-  * Aaron
+  * Aaron [character](http://adartsblog.tumblr.com/post/172391990895)
   * Christina [character animation](https://vimeo.com/262335866)
   * Gonzalo [Character logo](https://vimeo.com/261417287)
   * Xiu Ming
