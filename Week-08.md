@@ -13,7 +13,7 @@ Please post your AE character animations:
   * Kevin
   * Robert
   * Sam [wobbels](https://vimeo.com/262327016)
-  * Eryca
+  * Eryca [https://vimeo.com/262466231](PENTY)
   * Thamare [Blue](https://vimeo.com/262206138)
   * Amali 
   * Cheryl [Character Animation](https://vimeo.com/261668439)
