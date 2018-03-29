@@ -36,7 +36,7 @@ Please post your Sita Sings the Blues screenshots:
   * Robert
   * Sam [favorite scenes](https://www.behance.net/gallery/63817393/sita-sings-the-blues-screenshots?) [intermission scene](https://www.youtube.com/watch?v=GlQlo71S5pY)
   * Eryca[S.S.T.B](sheiserycatalia.umblr.com)
-  * Thamare 
+  * Thamare [S.S.T.B](sheiserycatalia.tumblr.com)
   * Amali [Sita](https://aroxanac.tumblr.com)
   * Cheryl [Works of Art](https://medium.com/@cherylgreenman/week-8-sita-sings-the-blues-c4f6a8a9e3)
   * Yunzhao [Sita Sings the Blues](https://www.dropbox.com/s/it7ovy4qiwvdt5f/WX20180329-145815%402x.png?dl=0)
