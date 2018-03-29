@@ -15,7 +15,7 @@ Please post your AE character animations:
   * Sam [wobbels](https://vimeo.com/262327016)
   * Eryca [PENTY](https://vimeo.com/262466231)
   * Thamare [Blue](https://vimeo.com/262206138)
-  * Amali 
+  * Amali [Lost](https://youtu.be/yoER-gdljao)
   * Cheryl [Character Animation](https://vimeo.com/261668439)
   * Yunzhao [Character Animation](https://www.dropbox.com/s/2uv8hftr8qghsc6/CHARACTER%202.mp4?dl=0)
   * Natasha
