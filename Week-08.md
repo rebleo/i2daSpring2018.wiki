@@ -26,7 +26,7 @@ Please post your Sita Sings the Blues screenshots:
   * Christina [sita screenshots](https://medium.com/@cmarin797/screenshots-of-sita-sings-the-blues-d7c72f67e298)
   * Gonzalo Sita sings the blues 7:00-9:00
   * Xiu Ming
-  * Radiya
+  * Radiya[screenshot] (https://78.media.tumblr.com/0fe1a15cd9b9cdb5e61f340f172337e0/tumblr_p6dac7hZbG1w0obsfo1_1280.jpg)
   * Danielle
   * Jieyun
   * Hannah [Sita Sings the Blues](https://hai2daspring2018.wordpress.com/2018/03/29/week-8-sita-sings-the-blues/)
