@@ -3,7 +3,7 @@
   * Eryca - Disneytoon Studios
   * Sam - ogilvy and mather
   * Amali : Nickelodeon
-  * Cheryl DreamWorks Studios 
+  * Cheryl - DreamWorks Studios 
   * Christina 
   * Gonzalo
   * Radiya
