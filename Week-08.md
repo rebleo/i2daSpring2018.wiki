@@ -1,5 +1,5 @@
 Please post your AE character animations:
-  * Alvin 
+  
   * Aaron [character](http://adartsblog.tumblr.com/post/172391990895)
   * Christina [character animation](https://vimeo.com/262335866)
   * Gonzalo [Character logo](https://vimeo.com/261417287)
@@ -19,6 +19,7 @@ Please post your AE character animations:
   * Cheryl [Character Animation](https://vimeo.com/261668439)
   * Yunzhao [Character Animation](https://vimeo.com/262467627)
   * Natasha [Jui](https://vimeo.com/262464293)
+  * Alvin [character](https://vimeo.com/262472988)
 
 Please post your Sita Sings the Blues screenshots:
   * Alvin [Screens](https://alvinprophete.wordpress.com/2018/03/29/sita-sings-the-blues-moments/)
