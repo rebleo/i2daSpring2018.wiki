@@ -4,7 +4,7 @@
   * Sam - ogilvy and mather
   * Amali : Nickelodeon
   * Cheryl - DreamWorks Studios 
-  * Christina 
+  * Christina -Studio 4c
   * Gonzalo
   * Radiya
   * Thamare 
