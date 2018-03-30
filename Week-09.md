@@ -1,6 +1,6 @@
 #### Group 1 - Research Presentations Week 10 : April 12 
   * Danis Cartoon Network Studios
-  * Eryca - Disneytoon Studios
+  * Eryca - Disney Television Animation
   * Sam - ogilvy and mather
   * Amali : Nickelodeon
   * Cheryl - DreamWorks Studios 
