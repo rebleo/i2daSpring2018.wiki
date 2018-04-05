@@ -3,7 +3,7 @@
   * Eryca - Disney Television Animation
   * Sam - ogilvy and mather
   * Amali : Nickelodeon
-  * Cheryl - DreamWorks Studios 
+  * Cheryl - XVIVO Scientific Animation 
   * Christina -Studio 4c
   * Gonzalo
   * Radiya
