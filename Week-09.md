@@ -7,7 +7,7 @@
   * Christina -Studio 4c
   * Gonzalo
   * Radiya
-  * Thamare- [PIXAR](https://prezi.com/indrisivss0g/pixar/)]
+  * Thamare- [PIXAR(https://prezi.com/indrisivss0g/pixar/)]
   * Kevin
 
 #### Group 2 - Research Presentations Week 11 : April 19
