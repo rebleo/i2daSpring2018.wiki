@@ -19,5 +19,5 @@
  * Alejandra
  * Robert 
  * Yunzhao 
- * Natasha Six Point Harness
+ * Natasha - Six Point Harness
  * Alvin 
