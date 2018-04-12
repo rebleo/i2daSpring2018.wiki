@@ -1,5 +1,6 @@
 #### Group 1 - Research Presentations Week 10 : April 12 
-  * Danis Cartoon Network Studios (https://docs.google.com/presentation/d/1qs1DWVfLzCHGN0hsET1eyV1Ue528_SaY_AvBUF_rYCk/edit#slide=id.g36eff2cee4_0_46)  * Eryca - Disney Television Animation
+  * Danis [Cartoon Network Studios](https://docs.google.com/presentation/d/1qs1DWVfLzCHGN0hsET1eyV1Ue528_SaY_AvBUF_rYCk/edit#slide=id.g36eff2cee4_0_46)
+  * Eryca - Disney Television Animation
   * Sam - ogilvy and mather
   * Amali : Nickelodeon
   * Cheryl - XVIVO Scientific Animation [Presentation](https://docs.google.com/presentation/d/1K4Der9uZjJftxb26qjxKXKAAWuX2rABg_udwHxzEEBI/edit#slide=id.g375f90d0ab_0_4)
