@@ -5,7 +5,7 @@
   * Amali : Nickelodeon
   * Cheryl - XVIVO Scientific Animation [Presentation](https://docs.google.com/presentation/d/1K4Der9uZjJftxb26qjxKXKAAWuX2rABg_udwHxzEEBI/edit#slide=id.g375f90d0ab_0_4)
   * Christina -Studio 4c [Slideshow](https://docs.google.com/presentation/d/17rVub84V_ViMBtbs4Y7OpJ_ONAWQMEFug8mS-aaNq3I/edit?usp=sharing)
-  * Gonzalo- warner brothers animations
+  * Gonzalo- warner brothers animations [slideshow](https://docs.google.com/presentation/d/1XSLcNh9BkvUnaquukUtHkX2N4hBivg-wmOlU6sREs54/edit#slide=id.p)
   * Radiya
   * Thamare- [PIXAR](https://prezi.com/indrisivss0g/pixar/)]
   * Kevin
