@@ -3,7 +3,7 @@
   * Eryca - Disney Television Animation
   * Sam - ogilvy and mather
   * Amali : Nickelodeon
-  * Cheryl - [XVIVO Scientific Animation](https://docs.google.com/presentation/d/1K4Der9uZjJftxb26qjxKXKAAWuX2rABg_udwHxzEEBI/edit#slide=id.g375f90d0ab_0_4)
+  * Cheryl - XVIVO Scientific Animation [Presentation](https://docs.google.com/presentation/d/1K4Der9uZjJftxb26qjxKXKAAWuX2rABg_udwHxzEEBI/edit#slide=id.g375f90d0ab_0_4)
   * Christina -Studio 4c [Slideshow](https://docs.google.com/presentation/d/17rVub84V_ViMBtbs4Y7OpJ_ONAWQMEFug8mS-aaNq3I/edit?usp=sharing)
   * Gonzalo
   * Radiya
