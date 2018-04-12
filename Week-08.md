@@ -6,7 +6,7 @@ Please post your AE character animations:
   * Xiu Ming
   * Radiya
   * Danielle
-  * Jieyun
+  * Jieyun[Lip-Synch](https://vimeo.com/264506442)
   * Hannah 
   * Alejandra [character animation](https://vimeo.com/262301481)
   * Danis [Character](https://youtu.be/Z0hImKc67NI)  
