@@ -2,7 +2,8 @@
   * Danis [Cartoon Network Studios](https://docs.google.com/presentation/d/1qs1DWVfLzCHGN0hsET1eyV1Ue528_SaY_AvBUF_rYCk/edit?usp=sharing)  
   * Eryca - Disney Television Animation
   * Sam - ogilvy and mather
-  * Amali : [Nickelodeon](https://docs.google.com/presentation/d/1EXP4HQYaxTZKwjVOvupHi799ILOsxzdw453Zx0uqhq8/edit#slide=id.p3)  * Cheryl - XVIVO Scientific Animation [Presentation](https://docs.google.com/presentation/d/1K4Der9uZjJftxb26qjxKXKAAWuX2rABg_udwHxzEEBI/edit#slide=id.g375f90d0ab_0_4)
+  * Amali : [Nickelodeon](https://docs.google.com/presentation/d/1EXP4HQYaxTZKwjVOvupHi799ILOsxzdw453Zx0uqhq8/edit#slide=id.p3)  
+  * Cheryl - XVIVO Scientific Animation [Presentation](https://docs.google.com/presentation/d/1K4Der9uZjJftxb26qjxKXKAAWuX2rABg_udwHxzEEBI/edit#slide=id.g375f90d0ab_0_4)
   * Christina -Studio 4c [Slideshow](https://docs.google.com/presentation/d/17rVub84V_ViMBtbs4Y7OpJ_ONAWQMEFug8mS-aaNq3I/edit?usp=sharing)
   * Gonzalo- warner brothers animations [slideshow](https://docs.google.com/presentation/d/1XSLcNh9BkvUnaquukUtHkX2N4hBivg-wmOlU6sREs54/edit#slide=id.p)
   * Radiya [Pierrot](https://docs.google.com/presentation/d/1Odt8ltYLoiRTqTIzQrC7_v3nPmIC2K88r8uy6mrjafw/edit?usp=sharing)
