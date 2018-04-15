@@ -3,7 +3,8 @@
  * Danis 
  * Eryca 
  * Sam 
- * Amali   
+ * Amali  [Final Project](https://aroxanac.tumblr.com)
+
  * Cheryl
  * Christina 
  * Gonzalo
