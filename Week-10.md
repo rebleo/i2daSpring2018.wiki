@@ -19,5 +19,5 @@
  * Alejandra
  * Robert 
  * Yunzhao 
- * Natasha -
+ * Natasha 
  * Alvin 
