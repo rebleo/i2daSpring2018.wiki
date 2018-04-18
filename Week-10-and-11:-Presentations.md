@@ -19,5 +19,5 @@
  * Alejandra
  * Robert 
  * Yunzhao 
- * Natasha [Dusty Studio] (https://docs.google.com/presentation/d/1e_KEHOa8enLeE6jTI3RHxiHk_ZkIyZZDkq595r7QJ60/edit?usp=sharing)
+ * Natasha [Dusty Studio](https://docs.google.com/presentation/d/1e_KEHOa8enLeE6jTI3RHxiHk_ZkIyZZDkq595r7QJ60/edit?usp=sharing)
  * Alvin 
