@@ -1,7 +1,6 @@
 #### Group 1 - Research Presentations Week 10 : April 12 
   * Danis [Cartoon Network Studios](https://docs.google.com/presentation/d/1qs1DWVfLzCHGN0hsET1eyV1Ue528_SaY_AvBUF_rYCk/edit?usp=sharing)  
   * Eryca - Disney Television Animation
-  * Sam - ogilvy and mather
   * Amali : [Nickelodeon](https://docs.google.com/presentation/d/1EXP4HQYaxTZKwjVOvupHi799ILOsxzdw453Zx0uqhq8/edit#slide=id.p3)  
   * Cheryl - XVIVO Scientific Animation [Presentation](https://docs.google.com/presentation/d/1K4Der9uZjJftxb26qjxKXKAAWuX2rABg_udwHxzEEBI/edit#slide=id.g375f90d0ab_0_4)
   * Christina -Studio 4c [Slideshow](https://docs.google.com/presentation/d/17rVub84V_ViMBtbs4Y7OpJ_ONAWQMEFug8mS-aaNq3I/edit?usp=sharing)
@@ -21,3 +20,4 @@
  * Yunzhao [东映](https://www.dropbox.com/s/h4g669uca4ni774/%E6%9C%AA%E5%91%BD%E5%90%8D.key?dl=0)
  * Natasha - Dusty Studio
  * Alvin 
+ * Sam - [South Park Studios](https://www.icloud.com/keynote-live/sc:0xfy8TCPj1GEwWA6H46TmXyDazTVIBJTLMpXvoJvVgoW8kp4ziM9sjNpMjDEXMm2LYW)
