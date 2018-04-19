@@ -15,7 +15,7 @@
  * Xiu Ming
  * Danielle: 
  * Jieyun
- * Hannah 
+ * Hannah [Animal Logic](https://docs.google.com/presentation/d/1rairIggMQQWSbAkkwH8k5C3khU4Ig8IUX1l1dIjUbOc/edit?usp=sharing) 
  * Alejandra
  * Robert 
  * Yunzhao 
