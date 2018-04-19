@@ -7,7 +7,7 @@
 
  * Cheryl [Final Project](https://medium.com/@cherylgreenman/final-project-what-i-am-thinking-about-thematically-39caa3c27ba8)
  * Christina 
- * Gonzalo
+ * Gonzalo [project] (https://www.tumblr.com/dashboard)
  * Radiya
  * Thamare 
  * Kevin
