@@ -5,7 +5,7 @@
  * Sam 
  * Amali  [Final Project](https://aroxanac.tumblr.com)
 
- * Cheryl
+ * Cheryl [Final Project](https://medium.com/@cherylgreenman/final-project-what-i-am-thinking-about-thematically-39caa3c27ba8)
  * Christina 
  * Gonzalo
  * Radiya
