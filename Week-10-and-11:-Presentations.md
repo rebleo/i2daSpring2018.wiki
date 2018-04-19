@@ -12,7 +12,7 @@
  * Aaron [ELOISA Studios](https://docs.google.com/presentation/d/1DWg3PU2C2bm-ajWBvcpLr6wHvVzgHzLDfEx2jrn1jko/edit#slide=id.p)
  * Xiu Ming
  * Danielle: 
- * Jieyun
+ * Jieyun[TOEI ANIMATION](https://docs.google.com/presentation/d/10kwGeRzVd4SPg8I75L-naoskKc77IabkL1kln47HSx0/edit#slide=id.gcb9a0b074_1_0)
  * Eryca - Disney Television Animation
  * Hannah [Animal Logic](https://docs.google.com/presentation/d/1rairIggMQQWSbAkkwH8k5C3khU4Ig8IUX1l1dIjUbOc/edit?usp=sharing) 
  * Alejandra - [William Street Production](http://prezi.com/hwpp0cwzjyf4/?utm_campaign=share&utm_medium=copy&rc=ex0share)
