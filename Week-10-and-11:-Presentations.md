@@ -10,7 +10,7 @@
   * Kevin- [MADHOUSE](https://docs.google.com/presentation/d/1URtk0s1TrMrcuCfh5Z_YAeEjseB0CeV-T3ifgHgYBAY/edit#slide=id.g1f87997393_0_782)
 
 #### Group 2 - Research Presentations Week 11 : April 19
- * Aaron
+ * Aaron [ELOISA Studios](https://docs.google.com/presentation/d/1DWg3PU2C2bm-ajWBvcpLr6wHvVzgHzLDfEx2jrn1jko/edit#slide=id.p)
  * Xiu Ming
  * Danielle: 
  * Jieyun
