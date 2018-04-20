@@ -15,7 +15,7 @@
  * Xiu Ming
  * Danielle
  * Jieyun
- * Hannah 
+ * Hannah [Final Project](https://hai2daspring2018.wordpress.com/2018/04/20/final-project-idea/)
  * Alejandra
  * Robert 
  * Yunzhao 
