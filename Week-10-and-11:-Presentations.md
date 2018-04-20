@@ -11,7 +11,7 @@
 #### Group 2 - Research Presentations Week 11 : April 19
  * Aaron [ELOISA Studios](https://docs.google.com/presentation/d/1DWg3PU2C2bm-ajWBvcpLr6wHvVzgHzLDfEx2jrn1jko/edit#slide=id.p)
  * Xiu Ming
- * Danielle: [Blue Sky Studios] 
+ * Danielle [Blue Sky Studios] 
 (https://docs.google.com/presentation/d/1pNLw-UXcTTcm8xB0G7upQ6AlWn-fM_7q40j6ikvg6vQ/edit#slide=id.p)
  * Jieyun[TOEI ANIMATION](https://docs.google.com/presentation/d/10kwGeRzVd4SPg8I75L-naoskKc77IabkL1kln47HSx0/edit#slide=id.gd5b15f0a3_5_26)
  * Eryca - Disney Television Animation
