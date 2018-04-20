@@ -1,4 +1,4 @@
-#### Start conceptualizing your final project. Post images of sketches, assets, a storyboard or initial AE composition to illustrate your ideas to the class.
+#### Start conceptualizing your final project. Post images of sketches, notes, assets, initial AE composition to illustrate your ideas. 
   * Alvin 
   * Aaron
   * Christina 
