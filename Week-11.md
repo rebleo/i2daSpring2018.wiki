@@ -17,5 +17,5 @@
   * Thamare 
   * Amali [Process](https://aroxanac.tumblr.com)
   * Cheryl [Storyboard](https://medium.com/@cherylgreenman/teaching-a-squirrel-how-to-be-a-cat-3e6a56af2063)
-  * Yunzhao 
+  * Yunzhao [Final Project](https://www.dropbox.com/s/8ie8dzkeh8s55vb/_DSC0233-2.JPG?dl=0)
   * Natasha [Sketches](https://natashaarias.wordpress.com/)
