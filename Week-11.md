@@ -7,7 +7,7 @@
   * Radiya 
   * Danielle
   * Jieyun
-  * Hannah [Sketches](https://hai2daspring2018.wordpress.com/2018/04/26/final-project-sketch/)
+  * Hannah [Sketch](https://hai2daspring2018.wordpress.com/2018/04/26/final-project-sketch/)
   * Alejandra 
   * Danis 
   * Kevin
