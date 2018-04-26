@@ -16,6 +16,6 @@
   * Eryca
   * Thamare 
   * Amali [Process](https://aroxanac.tumblr.com)
-  * Cheryl 
+  * Cheryl [Storyboard] https://medium.com/@cherylgreenman/teaching-a-squirrel-how-to-be-a-cat-3e6a56af2063
   * Yunzhao 
   * Natasha [Sketches](https://natashaarias.wordpress.com/)
