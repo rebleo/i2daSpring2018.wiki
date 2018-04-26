@@ -13,7 +13,7 @@
   * Kevin
   * Robert 
   * Sam [alien characters and props](https://www.behance.net/gallery/64925581/alien-animation-sketches)
-  * Eryca
+  * Eryca [Process F.P](https://drive.google.com/file/d/1ChBnBWCTZRcM8HcJ4wZH3fjRTAOWaX_6/view)
   * Thamare 
   * Amali [Process](https://aroxanac.tumblr.com)
   * Cheryl [Storyboard](https://medium.com/@cherylgreenman/teaching-a-squirrel-how-to-be-a-cat-3e6a56af2063)
