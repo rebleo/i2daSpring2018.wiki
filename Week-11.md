@@ -14,7 +14,7 @@
   * Robert 
   * Sam [alien characters and props](https://www.behance.net/gallery/64925581/alien-animation-sketches)
   * Eryca [Process F.P](https://drive.google.com/file/d/1ChBnBWCTZRcM8HcJ4wZH3fjRTAOWaX_6/view)
-  * Thamare [Project]9http://(trejouis.blogspot.com/2018/04/project.htm)
+  * Thamare [Project](http://trejouis.blogspot.com/2018/04/project.html)
   * Amali [Process](https://aroxanac.tumblr.com)
   * Cheryl [Storyboard](https://medium.com/@cherylgreenman/teaching-a-squirrel-how-to-be-a-cat-3e6a56af2063)
   * Yunzhao [Final Project](https://www.dropbox.com/s/8ie8dzkeh8s55vb/_DSC0233-2.JPG?dl=0)
