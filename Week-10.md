@@ -14,7 +14,7 @@
  * Aaron
  * Xiu Ming
  * Danielle
- * Jieyun
+ * Jieyun [Final project](https://jx400343878.wordpress.com/2018/04/26/sketch/)
  * Hannah [Final Project](https://hai2daspring2018.wordpress.com/2018/04/20/final-project-idea/)
  * Alejandra
  * Robert 
