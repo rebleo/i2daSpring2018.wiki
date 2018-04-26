@@ -10,7 +10,7 @@
   * Hannah [Sketch](https://hai2daspring2018.wordpress.com/2018/04/26/final-project-sketch/)
   * Alejandra 
   * Danis [Final Project](https://danismarisela.tumblr.com/)  
-  * Kevin
+  * Kevin - [Animation Final](https://wordpress.com/post/gamedesignspring2018.wordpress.com/379)
   * Robert 
   * Sam [alien characters and props](https://www.behance.net/gallery/64925581/alien-animation-sketches)
   * Eryca [Process F.P](https://drive.google.com/file/d/1ChBnBWCTZRcM8HcJ4wZH3fjRTAOWaX_6/view)
