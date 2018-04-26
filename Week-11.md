@@ -2,7 +2,7 @@
   * Alvin 
   * Aaron
   * Christina [story board](https://cdn-images-1.medium.com/max/600/1*o_y43kB0hMwagEffUkhSMA.jpeg) and [sketch](https://cdn-images-1.medium.com/max/600/1*3FvSZqgjBX245f0Itx9Hbw.jpeg)
-  * Gonzalo 
+  * Gonzalo [project](https://gonzalo1621.tumblr.com/)
   * Xiu Ming
   * Radiya 
   * Danielle
