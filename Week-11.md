@@ -15,7 +15,7 @@
   * Sam 
   * Eryca
   * Thamare 
-  * Amali 
+  * Amali [Process](https://aroxanac.tumblr.com)
   * Cheryl 
   * Yunzhao 
   * Natasha [Animated Story - Sketch](https://natashaarias.wordpress.com/)
