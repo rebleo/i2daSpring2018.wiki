@@ -6,7 +6,7 @@
   * Xiu Ming
   * Radiya 
   * Danielle
-  * Jieyun
+  * Jieyun[Final Project](https://jx400343878.wordpress.com/2018/04/26/dreaming-pig-2/)
   * Hannah [Sketch](https://hai2daspring2018.wordpress.com/2018/04/26/final-project-sketch/)
   * Alejandra 
   * Danis 
