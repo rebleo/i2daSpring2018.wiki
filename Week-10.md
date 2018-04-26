@@ -1,6 +1,6 @@
 #### Please post an image from your sketchbook or inspiration image that will be relevant to your final project. Please include a few sentences explaining what you are thinking about either thematically or technically. If you want to animate a specific audio recording (song, interview, talking head, etc) you can talk about that as well.
 
- * Danis 
+ * Danis [Final Project](https://danismarisela.tumblr.com/)
  * Eryca 
  * Sam [Final Project Ideas](https://www.behance.net/gallery/64652595/Final-Project-Ideas?)
  * Amali  [Final Project](https://aroxanac.tumblr.com)
