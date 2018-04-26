@@ -13,7 +13,7 @@
  * Xiu Ming
  * Danielle [Blue Sky Studios](https://daniellefrancablog.files.wordpress.com/2018/04/animation-studio.pdf)
  * Jieyun[TOEI ANIMATION](https://docs.google.com/presentation/d/10kwGeRzVd4SPg8I75L-naoskKc77IabkL1kln47HSx0/edit#slide=id.gd5b15f0a3_5_26)
- * Eryca - Disney Television Animation
+ * Eryca - [Disney Television Animation](https://docs.google.com/presentation/d/1szjtW_hwZR4kwhaX8vaWbr4IxNNWZ0MHOKJ5CVlpfVA/edit?usp=sharing)
  * Hannah [Animal Logic](https://docs.google.com/presentation/d/1rairIggMQQWSbAkkwH8k5C3khU4Ig8IUX1l1dIjUbOc/edit?usp=sharing) 
  * Alejandra - [William Street Production](http://prezi.com/hwpp0cwzjyf4/?utm_campaign=share&utm_medium=copy&rc=ex0share)
  * Robert [Gracie Films](https://cuny-my.sharepoint.com/:p:/g/personal/robert_mulewski61_qmail_cuny_edu/EdtH1SOSgWBPiVc0axIh7wQB3FcfMKw2Z8eCMIGet4E6OA?e=paM4Hy)
