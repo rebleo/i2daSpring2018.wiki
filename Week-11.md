@@ -12,7 +12,7 @@
   * Danis 
   * Kevin
   * Robert 
-  * Sam 
+  * Sam [alien characters and props](https://www.behance.net/gallery/64925581/alien-animation-sketches)
   * Eryca
   * Thamare 
   * Amali [Process](https://aroxanac.tumblr.com)
