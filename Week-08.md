@@ -10,7 +10,7 @@ Please post your AE character animations:
   * Hannah 
   * Alejandra [character animation](https://vimeo.com/262301481)
   * Danis [Character](https://youtu.be/Z0hImKc67NI)  
-  * Kevin [character] (https://vimeo.com/262471972)
+  * Kevin [Animation](https://www.dropbox.com/s/7hm7i6zqi3qeqwu/Robot_Cassiel_movie2.mov?dl=0)
   * Robert [character](https://vimeo.com/262471972)
   * Sam [wobbels](https://vimeo.com/262327016)
   * Eryca [PENTY](https://vimeo.com/262466231)
