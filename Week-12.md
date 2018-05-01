@@ -14,7 +14,7 @@
 * **Sam**
 * **Eryca**
 * **Thamare**
-* **Amali** [Character](https://aroxanac.tumblr.com)
+* **Amali** [Character](https://aroxanac.tumblr.com)& [Animatic](https://vimeo.com/267488437)
 * **Cheryl**
 * **Yunzhao **
 * **Natasha**
