@@ -1,20 +1,20 @@
 * **Alvin**
 * **Aaron**
-* **Christina **
+* **Christina**
 * **Gonzalo**
 * **Xiu Ming**
 * **Radiya**
 * **Danielle**
 * **Jieyun**
-* **Hannah **
+* **Hannah**
 * **Alejandra**
 * **Danis**
-* **Kevin **
+* **Kevin**
 * **Robert**
-* **Sam **
-* **Eryca **
+* **Sam**
+* **Eryca**
 * **Thamare**
 * **Amali**
-* **Cheryl **
+* **Cheryl**
 * **Yunzhao **
 * **Natasha**
