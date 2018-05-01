@@ -14,7 +14,7 @@
 * **Sam**
 * **Eryca**
 * **Thamare**
-* **Amali**
+* **Amali** [Character](https://aroxanac.tumblr.com)
 * **Cheryl**
 * **Yunzhao **
 * **Natasha**
