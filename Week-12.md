@@ -17,4 +17,4 @@
 * **Amali** [Character](https://aroxanac.tumblr.com) & [Animatic](https://vimeo.com/267488437)
 * **Cheryl** [Animatic](https://vimeo.com/267876340)
 * **Yunzhao**
-* **Natasha** [Animatic](https://vimeo.com/267874511)
+* **Natasha** [Animatic](https://vimeo.com/267878971)
