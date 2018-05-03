@@ -13,7 +13,7 @@
 * **Robert**
 * **Sam**
 * **Eryca**
-* **Thamare**[Animatic](https://vimeo.com/267728984)
+* **Thamare** [Animatic](https://vimeo.com/267728984)
 * **Amali** [Character](https://aroxanac.tumblr.com) & [Animatic](https://vimeo.com/267488437)
 * **Cheryl**
 * **Yunzhao**
