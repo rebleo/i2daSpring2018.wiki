@@ -15,6 +15,6 @@
 * **Eryca**
 * **Thamare** [Animatic](https://vimeo.com/267728984)
 * **Amali** [Character](https://aroxanac.tumblr.com) & [Animatic](https://vimeo.com/267488437)
-* **Cheryl**
+* **Cheryl**[Animatic](https://vimeo.com/267856185)
 * **Yunzhao**
 * **Natasha**
