@@ -5,7 +5,7 @@
 * **Xiu Ming**
 * **Radiya**
 * **Danielle**
-* **Jieyun**
+* **Jieyun** [Animatic](https://vimeo.com/267908107)
 * **Hannah** [Animatic](https://vimeo.com/267881160)
 * **Alejandra** [Animatic](https://vimeo.com/267906152)
 * **Danis** [Animatic 1](https://vimeo.com/267819572), [Animatic 2](https://vimeo.com/267819160) 
