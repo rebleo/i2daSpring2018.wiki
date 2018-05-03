@@ -8,7 +8,7 @@
 * **Jieyun**
 * **Hannah**
 * **Alejandra**
-* **Danis**
+* **Danis** [Animatic 1](https://www.youtube.com/watch?v=dgXC7ysumrQ), [Animatic 2](https://www.youtube.com/watch?v=qecSxQycAOo) 
 * **Kevin**
 * **Robert**
 * **Sam**
