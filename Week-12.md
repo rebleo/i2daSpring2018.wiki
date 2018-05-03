@@ -1,6 +1,6 @@
 * **Alvin**
 * **Aaron**
-* **Christina**
+* **Christina** [Animatic](https://vimeo.com/267900412)
 * **Gonzalo**
 * **Xiu Ming**
 * **Radiya**
