@@ -8,7 +8,7 @@
 * **Jieyun**
 * **Hannah** [Animatic](https://vimeo.com/267881160)
 * **Alejandra**
-* **Danis** [Animatic 1](https://www.youtube.com/watch?v=dgXC7ysumrQ), [Animatic 2](https://www.youtube.com/watch?v=qecSxQycAOo) 
+* **Danis** [Animatic 1](https://vimeo.com/267819572), [Animatic 2](https://vimeo.com/267819160) 
 * **Kevin**
 * **Robert**
 * **Sam** [Alien Animatic](https://vimeo.com/267852939)
