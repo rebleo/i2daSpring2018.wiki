@@ -1,0 +1,3 @@
+What ever point you are in your final project process - if you have assets or initial animations you would like feed back on at the top of next class please post below. If you did not screen an animatic in tonight's class please post on [last week's wiki](https://github.com/rebleo/i2daSpring2018/wiki/Week-12) so we can screen them next week. Note you are now responsible for adding your own name to the wiki.
+
+* Rebecca - [Course Evaluations](www.qc.cuny.edu/evaluate)
