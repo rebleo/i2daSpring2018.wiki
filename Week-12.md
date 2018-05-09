@@ -1,7 +1,7 @@
 * **Alvin**
 * **Aaron**
 * **Christina** [Animatic](https://vimeo.com/267900412)
-* **Gonzalo**
+* **Gonzalo** [Animatic](https://vimeo.com/268845696)
 * **Xiu Ming**
 * **Radiya**
 * **Danielle**
