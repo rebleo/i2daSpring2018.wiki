@@ -6,7 +6,7 @@ What ever point you are in your final project process - if you have assets or in
 
 **Gonzalo** [samurai fight incomplete "No sound"](https://vimeo.com/268842532)
 
-**Sam**- [Opening scene](https://vimeo.com/268914276)  +  [Ship Landing](https://vimeo.com/269094494)
+**Sam**- [Opening scene](https://vimeo.com/268914276)  +  [Ship Landing 2](https://vimeo.com/269094494)
 
 **Cheryl-**[What I have done so far & no sound](https://vimeo.com/268916952)
 
