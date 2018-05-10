@@ -12,7 +12,7 @@
 * **Kevin**
 * **Robert** [Animatic] (https://vimeo.com/269081516)
 * **Sam** [Alien Animatic](https://vimeo.com/267852939)
-* **Eryca**
+* **Eryca**[this](https://vimeo.com/269091442)
 * **Thamare** [Animatic](https://vimeo.com/267728984)
 * **Amali** [Character](https://aroxanac.tumblr.com) & [Animatic](https://vimeo.com/267488437)
 * **Cheryl** [Animatic](https://vimeo.com/267876340)
