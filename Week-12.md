@@ -1,4 +1,4 @@
-* **Alvin**
+* **Alvin** [Animatic](https://vimeo.com/269089871)
 * **Aaron**
 * **Christina** [Animatic](https://vimeo.com/267900412)
 * **Gonzalo** [Animatic](https://vimeo.com/268845696)
