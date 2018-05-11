@@ -15,3 +15,6 @@ What ever point you are in your final project process - if you have assets or in
 **Robert-** [update from last week](https://vimeo.com/269081516)
 
 **Kevin - [In Progress](https://vimeo.com/269086104)
+
+**Natasha** - [What I have so far] (https://vimeo.com/269233639)
+
