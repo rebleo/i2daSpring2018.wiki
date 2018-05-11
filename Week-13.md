@@ -16,5 +16,5 @@ What ever point you are in your final project process - if you have assets or in
 
 **Kevin - [In Progress](https://vimeo.com/269086104)
 
-**Natasha** - [What I have so far] (https://vimeo.com/269233639)
+**Natasha** - [What I have so far](https://vimeo.com/269233639)
 
