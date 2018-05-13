@@ -4,7 +4,7 @@ Please post your screenshot:
   * Aaron
   * Christina [Edited Photo](https://medium.com/@cmarin797/editted-photo-b8424f2e28ee)
   * Gonzalo [Image](https://gonzalo1621.tumblr.com/post/172108132043/after-playing-with-the-hue-and-saturation-ive)
-  * Xiu Ming
+  * Xiu Ming[Building](https://xiuminga.wixsite.com/mysite) 
   * Radiya [RGB change](https://radiyaaa.tumblr.com/post/172386120251/pic-1-r-109-g83-b58-pic-2-r110-g74-b52)
   * Danielle
   * Jieyun[Flower shop](https://jx400343878.wordpress.com)
