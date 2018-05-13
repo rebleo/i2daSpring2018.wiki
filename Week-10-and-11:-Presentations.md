@@ -10,7 +10,7 @@
 
 #### Group 2 - Research Presentations Week 11 : April 19
  * Aaron [ELOISA Studios](https://docs.google.com/presentation/d/1DWg3PU2C2bm-ajWBvcpLr6wHvVzgHzLDfEx2jrn1jko/edit#slide=id.p)
- * Xiu Ming
+ * Xiu Ming [Kyoto Animation](https://docs.google.com/presentation/d/16chHS7RZTtdn4PfDO1hg8VzA0m8tKWrySizGewr6dpk/edit?usp=sharing)
  * Danielle [Blue Sky Studios](https://daniellefrancablog.files.wordpress.com/2018/04/animation-studio.pdf)
  * Jieyun[TOEI ANIMATION](https://docs.google.com/presentation/d/10kwGeRzVd4SPg8I75L-naoskKc77IabkL1kln47HSx0/edit#slide=id.gd5b15f0a3_5_26)
  * Eryca - [Disney Television Animation](https://docs.google.com/presentation/d/1szjtW_hwZR4kwhaX8vaWbr4IxNNWZ0MHOKJ5CVlpfVA/edit?usp=sharing)
