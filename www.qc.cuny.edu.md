@@ -1,0 +1,1 @@
+One of the best teachers I have ever had in my school career. She really cares about her students and she tries very hard to make the class as fun as possible. I learned a lot in this class and I would 100% take her again!
