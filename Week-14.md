@@ -7,3 +7,5 @@ Jieyun Xiao -[Dreaming Pig 2(Work in progress)](https://vimeo.com/270514562)
 Natasha Arias - [Scribbles Video - More Progress](https://vimeo.com/269988643)
 
 Natasha Arias - [After Effects Screenshot](https://natashaarias.wordpress.com/2018/05/17/scribbles-dance-scene/)
+
+Thamare Rejouis -[progress](https://vimeo.com/270530946)
