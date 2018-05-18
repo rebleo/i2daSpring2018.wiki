@@ -8,7 +8,7 @@ Natasha Arias - [Progress on the Scribbles Video](https://vimeo.com/269988643)
 
 Natasha Arias - [After Effects Screenshot](https://natashaarias.wordpress.com/2018/05/17/scribbles-dance-scene/)
 
-Thamare Rejouis -[progress](https://vimeo.com/270530946)
+Thamare Rejouis -[progress](https://vimeo.com/270530946) [progressing2](http://trejouis.blogspot.com/2018/05/blog-post_17.html)
 
 Sam - [What I have so far](https://vimeo.com/270545587)
 
