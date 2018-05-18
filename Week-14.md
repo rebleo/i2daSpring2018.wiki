@@ -11,3 +11,5 @@ Natasha Arias - [After Effects Screenshot](https://natashaarias.wordpress.com/20
 Thamare Rejouis -[progress](https://vimeo.com/270530946)
 
 Sam - [What I have so far](https://vimeo.com/270545587)
+
+Cheryl- [Animation in progress](https://www.youtube.com/watch?v=aak5GE7rKOs&feature=youtu.be)
