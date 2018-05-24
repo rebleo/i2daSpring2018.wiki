@@ -14,4 +14,4 @@ Sam - [What I have so far](https://vimeo.com/270545587)
 
 Cheryl- [Animation in progress](https://www.youtube.com/watch?v=aak5GE7rKOs&feature=youtu.be)
 
-Alejandra- 
+Alejandra- [work in progress](https://vimeo.com/271767828)
