@@ -23,4 +23,4 @@ Thamare [The Singer](https://vimeo.com/271403059)
 
 **Aaron** Chosen1nes Bumper [Motion Graphics Promo/Animation](https://vimeo.com/271762478)
 
-**Christina**
+**Christina** Rite of Spring [https://vimeo.com/271764711]
