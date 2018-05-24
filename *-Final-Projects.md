@@ -20,3 +20,5 @@ Thamare [The Singer](https://vimeo.com/271403059)
 **Alejandra**
 
 **Hannah** HA Bumper Reel [Opening](https://vimeo.com/271754367), [End](https://vimeo.com/271754385)
+
+**Aaron** Chosen1nes Bumper [Motion Graphics Promo/Animation](https://vimeo.com/271762478)
