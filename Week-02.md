@@ -14,7 +14,7 @@
   * Rebecca - [The Title of My Project](http://oldobjectsnewideas.com/ida/undrstndg.gif)
   * Christina- [Bird!](https://cdn-images-1.medium.com/max/1000/1*6RY34QVvJjxv4Bw8k2LRwA.gif)
   * Radiya- [Room Phases](https://78.media.tumblr.com/c6d91b323eefdf5bd04f163622f08db3/tumblr_p47qpbGUX91w0obsfo1_1280.gif)
-  * Robert
+  * Robert [gif trump] (https://vimeo.com/271812117)
   * Alvin [A Snail Runs.](https://alvinprophete.wordpress.com/2018/02/15/a-snail-runs/)
   * Thamare [Blue box](https://youtu.be/HgW-9mmFO_4)
   * Kevin [Sword](https://kevinartstudios.com/animationblog/index.php/2018/02/15/sword-animation/)
